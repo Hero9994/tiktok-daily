@@ -18174,7 +18174,7 @@
       "due_at": "2026-11-29T15:00:00Z",
       "status": "content_ready",
       "created_at": "2026-11-29T12:34:16.796600Z",
-      "image_attempts": 0,
+      "image_attempts": 1,
       "idea": "An abstract study of memory and everyday life, rendered as layered monochrome paper forms touched by a warm beam of light.",
       "prompt": "Create original abstract cinematic art inspired by Egyptian drama: layered monochrome paper textures and soft geometric shadows, with a restrained warm light cutting through a muted gray palette. Quiet, contemplative mood, subtle film grain, elegant composition. Keep all focal elements within the upper 65% and central 80% of the frame, leaving the lower area visually calm for an Arabic information panel. No people, text, logos, poster imitation, recognizable characters, or violence.",
       "title": "فوتوكوبي",
