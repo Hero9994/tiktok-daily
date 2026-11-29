@@ -18172,7 +18172,7 @@
       "day": "2026-11-29",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-11-29T15:00:00Z",
-      "status": "content_ready",
+      "status": "image_ready",
       "created_at": "2026-11-29T12:34:16.796600Z",
       "image_attempts": 1,
       "idea": "An abstract study of memory and everyday life, rendered as layered monochrome paper forms touched by a warm beam of light.",
@@ -18251,7 +18251,19 @@
         "source_identity_check": "Arabic title, release year and work kind matched to the source page"
       },
       "watch_reason": "قد يناسب محبي الدراما المصرية.",
-      "post_kind": "cinema"
+      "post_kind": "cinema",
+      "hero_file": "2026-11-29-7ca7c6eb60-art.jpg",
+      "image_file": "2026-11-29-7ca7c6eb60-1.jpg",
+      "image_sha256": "de2e6712d84a9a4d919903c3c323bb7e7fca16e2bd9bb29cfec2c33678b15909",
+      "image_dhash": "e090a0773f3e7ce5",
+      "image_assets": [
+        {
+          "file": "2026-11-29-7ca7c6eb60-1.jpg",
+          "sha256": "de2e6712d84a9a4d919903c3c323bb7e7fca16e2bd9bb29cfec2c33678b15909"
+        }
+      ],
+      "football_template": null,
+      "cinema_template": "cinema-reference-reviewed-warning-v4"
     }
   },
   "image_requests": {
