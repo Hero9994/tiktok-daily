@@ -18172,9 +18172,86 @@
       "day": "2026-11-29",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-11-29T15:00:00Z",
-      "status": "planned",
+      "status": "content_ready",
       "created_at": "2026-11-29T12:34:16.796600Z",
-      "image_attempts": 0
+      "image_attempts": 0,
+      "idea": "An abstract study of memory and everyday life, rendered as layered monochrome paper forms touched by a warm beam of light.",
+      "prompt": "Create original abstract cinematic art inspired by Egyptian drama: layered monochrome paper textures and soft geometric shadows, with a restrained warm light cutting through a muted gray palette. Quiet, contemplative mood, subtle film grain, elegant composition. Keep all focal elements within the upper 65% and central 80% of the frame, leaving the lower area visually calm for an Arabic information panel. No people, text, logos, poster imitation, recognizable characters, or violence.",
+      "title": "فوتوكوبي",
+      "caption": "تنبيه: قد يتضمن العمل مشاهد غير مناسبة\n\nتصميم أُعد بمساعدة الذكاء الاصطناعي.\n\nفيلم دراما مصري من إنتاج عام 2017.\n\n#أفلام #سينما #ترشيحات #ماذا_تشاهد #مسلسلات\n\nشاهدها على سيرفراتنا بجودة عالية وبدون تقطيع ⚡🏆",
+      "hashtags": [
+        "#أفلام",
+        "#سينما",
+        "#ترشيحات",
+        "#ماذا_تشاهد",
+        "#مسلسلات"
+      ],
+      "description": "فيلم دراما مصري من إنتاج عام 2017.",
+      "subject_id": "wikipedia-ar:6272702",
+      "subject_title": "فوتوكوبي",
+      "summary": "فيلم دراما مصري من إنتاج عام 2017.",
+      "source_url": "https://ar.wikipedia.org/wiki/%D9%81%D9%88%D8%AA%D9%88%D9%83%D9%88%D8%A8%D9%8A",
+      "cinema_details": {
+        "poster_url": "https://upload.wikimedia.org/wikipedia/ar/5/5f/%D9%85%D9%84%D8%B5%D9%82_%D9%81%D9%8A%D9%84%D9%85_%D9%81%D9%88%D8%AA%D9%88_%D9%83%D9%88%D8%A8%D9%8A.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "facts": [
+          {
+            "label": "نوع العمل",
+            "value": "فيلم"
+          },
+          {
+            "label": "سنة الإصدار",
+            "value": "2017"
+          },
+          {
+            "label": "بلد الإنتاج",
+            "value": "مصر"
+          },
+          {
+            "label": "اللغة الأصلية",
+            "value": "العربية"
+          },
+          {
+            "label": "تقييم السينما.كوم",
+            "value": "7.4 / 10"
+          }
+        ],
+        "genres": [
+          "فلم دراما"
+        ],
+        "cast": [],
+        "source_url": "https://www.wikidata.org/wiki/Q65689171",
+        "tvmaze_url": null
+      },
+      "subject_wikidata": "Q65689171",
+      "subject_imdb": "tt7464158",
+      "subject_elcinema": "2045418",
+      "cinema_review": {
+        "wikipedia_title": "فوتوكوبي",
+        "wikipedia_pageid": 6272702,
+        "wikidata_id": "Q65689171",
+        "imdb_id": "tt7464158",
+        "wiki_language": "ar",
+        "release_year": 2017,
+        "kind": "film",
+        "language": "ar",
+        "elcinema_id": "2045418",
+        "review_url": "https://elcinema.com/work/2045418/",
+        "critic_rating": 7.4,
+        "rating_votes_lower_bound": 130,
+        "poster_url": "https://media0106.elcinema.com/uploads/_320x_7ba8c476b422acb31b1f8a059aee7590b4ab80c4978bdad30fe2f227565fe448.jpg",
+        "production_country": "EG",
+        "rating_source": "ElCinema",
+        "rating_scale": 10,
+        "sexual_focus": false,
+        "sex_nudity": "occasional_mature",
+        "reviewed_at": "2026-10-28",
+        "warning_required": true,
+        "content_review_basis": "synopsis_and_genre",
+        "review_note": "Arabic synopsis and work genre reviewed; narrative is not principally erotic. Adult scenes may occur; not a scene-by-scene audit.",
+        "source_identity_check": "Arabic title, release year and work kind matched to the source page"
+      },
+      "watch_reason": "قد يناسب محبي الدراما المصرية.",
+      "post_kind": "cinema"
     }
   },
   "image_requests": {
