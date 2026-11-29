@@ -18174,7 +18174,7 @@
       "day": "2026-11-29",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-11-29T15:00:00Z",
-      "status": "accepted",
+      "status": "sent",
       "created_at": "2026-11-29T12:34:16.796600Z",
       "image_attempts": 1,
       "idea": "An abstract study of memory and everyday life, rendered as layered monochrome paper forms touched by a warm beam of light.",
@@ -18278,8 +18278,10 @@
       "video_url": "https://raw.githubusercontent.com/Hero9994/tiktok-daily/13f02c57bd660cf730a64120d1da8488e02ab2ac/videos/2026-11-29-7ca7c6eb60.mp4",
       "attempted_at": "2026-11-29T12:32:40.855030Z",
       "post_id": "6b0c1be2b0c89c1e602b38b3",
-      "buffer_status": "scheduled",
-      "last_checked_at": "2026-11-29T12:34:42.734574Z"
+      "buffer_status": "sent",
+      "last_checked_at": "2026-11-29T19:01:48.578741Z",
+      "sent_at": "2026-11-29T15:02:00.807Z",
+      "external_link": "https://tiktok.com/@tk.player7/video/7713608610378550567"
     }
   },
   "image_requests": {
