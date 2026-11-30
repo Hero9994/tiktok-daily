@@ -19956,7 +19956,12 @@
       "image_url": "https://raw.githubusercontent.com/Hero9994/tiktok-daily/b0cbe8e3d9119ae72dc1d2f3fa259f6154380f37/images/2026-11-30-7515daa3bd-1.jpg",
       "image_urls": [
         "https://raw.githubusercontent.com/Hero9994/tiktok-daily/b0cbe8e3d9119ae72dc1d2f3fa259f6154380f37/images/2026-11-30-7515daa3bd-1.jpg"
-      ]
+      ],
+      "video_file": "2026-11-30-7515daa3bd.mp4",
+      "video_sha256": "d9b3c6ecfff606e7b17d0c360899dc3c407b740db958421a1ad551f3b7e14274",
+      "video_fingerprint": "9988bcc8faf3808022ca8d81853c8ed9e102f494eef2922078aa07fac8134bfc",
+      "music_file": "assets/audio/cinema.m4a",
+      "music_sha256": "683b8a564f9bfd66da503ca0a0c63a8d096e2eba004bbf2aec4a9e164b2b86cd"
     }
   },
   "image_requests": {
