@@ -19853,7 +19853,7 @@
       "day": "2026-11-30",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-11-30T15:00:00Z",
-      "status": "image_ready",
+      "status": "submitting",
       "created_at": "2026-11-30T14:26:25.146432Z",
       "image_attempts": 1,
       "idea": "An abstract cinematic portrait of Earth’s natural environments, flowing from deep ocean hues into misty forests and distant mountains.",
@@ -19962,7 +19962,8 @@
       "video_fingerprint": "9988bcc8faf3808022ca8d81853c8ed9e102f494eef2922078aa07fac8134bfc",
       "music_file": "assets/audio/cinema.m4a",
       "music_sha256": "683b8a564f9bfd66da503ca0a0c63a8d096e2eba004bbf2aec4a9e164b2b86cd",
-      "video_url": "https://raw.githubusercontent.com/Hero9994/tiktok-daily/caf3c4329d8c14691e4cba9778075128461d72db/videos/2026-11-30-7515daa3bd.mp4"
+      "video_url": "https://raw.githubusercontent.com/Hero9994/tiktok-daily/caf3c4329d8c14691e4cba9778075128461d72db/videos/2026-11-30-7515daa3bd.mp4",
+      "attempted_at": "2026-11-30T14:24:53.075143Z"
     }
   },
   "image_requests": {
