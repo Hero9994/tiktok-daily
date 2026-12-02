@@ -20059,7 +20059,7 @@
       "day": "2026-12-02",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-02T22:01:43.602311Z",
-      "status": "image_ready",
+      "status": "submitting",
       "created_at": "2026-12-02T22:01:43.602311Z",
       "image_attempts": 1,
       "idea": "An abstract Syrian drama moodscape built from layered architectural shadows and a quiet, luminous central corridor.",
@@ -20150,7 +20150,8 @@
       "video_fingerprint": "7210eb7cee20f6f8673f3bbc7e85f32d323d675e9f9dbe2d5cb78ff23fd1f702",
       "music_file": "assets/audio/cinema.m4a",
       "music_sha256": "683b8a564f9bfd66da503ca0a0c63a8d096e2eba004bbf2aec4a9e164b2b86cd",
-      "video_url": "https://raw.githubusercontent.com/Hero9994/tiktok-daily/412ecfc9e93249070919de9d7d711c6f466abf08/videos/2026-12-02-54e2be51e3.mp4"
+      "video_url": "https://raw.githubusercontent.com/Hero9994/tiktok-daily/412ecfc9e93249070919de9d7d711c6f466abf08/videos/2026-12-02-54e2be51e3.mp4",
+      "attempted_at": "2026-12-02T22:00:17.610841Z"
     }
   },
   "image_requests": {
