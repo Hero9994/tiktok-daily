@@ -20059,9 +20059,76 @@
       "day": "2026-12-02",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-02T22:01:43.602311Z",
-      "status": "planned",
+      "status": "content_ready",
       "created_at": "2026-12-02T22:01:43.602311Z",
-      "image_attempts": 0
+      "image_attempts": 0,
+      "idea": "An abstract Syrian drama moodscape built from layered architectural shadows and a quiet, luminous central corridor.",
+      "prompt": "Create original abstract cinematic artwork inspired by Syrian television drama: layered geometric shadows, subtle architectural forms, a luminous central corridor, and a restrained deep-blue and amber palette. No people, faces, logos, text, violence, or recognizable copyrighted imagery. Keep the focal elements within the upper 65% and central 80% of the frame, leaving the lower portion calm and uncluttered for an Arabic information panel.",
+      "title": "عناية مشددة",
+      "caption": "تنبيه: قد يتضمن العمل مشاهد غير مناسبة\n\nتصميم أُعد بمساعدة الذكاء الاصطناعي.\n\nمسلسل درامي سوري عُرض عام 2015.\n\n#مسلسلات #أفلام #سينما #ترشيحات #ماذا_تشاهد\n\nشاهدها على سيرفراتنا بجودة عالية وبدون تقطيع ⚡🏆",
+      "hashtags": [
+        "#مسلسلات",
+        "#أفلام",
+        "#سينما",
+        "#ترشيحات",
+        "#ماذا_تشاهد"
+      ],
+      "description": "مسلسل درامي سوري عُرض عام 2015.",
+      "subject_id": "wikipedia-ar:3371145",
+      "subject_title": "عناية مشددة (مسلسل)",
+      "summary": "مسلسل درامي سوري عُرض عام 2015.",
+      "source_url": "https://ar.wikipedia.org/wiki/%D8%B9%D9%86%D8%A7%D9%8A%D8%A9_%D9%85%D8%B4%D8%AF%D8%AF%D8%A9_(%D9%85%D8%B3%D9%84%D8%B3%D9%84)",
+      "cinema_details": {
+        "poster_url": "https://media0106.elcinema.com/uploads/_320x_ff352a5ab04c276667da86534af2ebab68ade07640bcebff765b622fb5ee22c1.jpg",
+        "facts": [
+          {
+            "label": "نوع العمل",
+            "value": "مسلسل"
+          },
+          {
+            "label": "سنة الإصدار",
+            "value": "2015"
+          },
+          {
+            "label": "تقييم السينما.كوم",
+            "value": "7.5 / 10"
+          }
+        ],
+        "genres": [],
+        "cast": [],
+        "source_url": "https://www.wikidata.org/wiki/Q31077262",
+        "tvmaze_url": null
+      },
+      "subject_wikidata": "Q31077262",
+      "subject_imdb": null,
+      "subject_elcinema": "2032376",
+      "cinema_review": {
+        "wikipedia_title": "عناية مشددة (مسلسل)",
+        "wikipedia_pageid": 3371145,
+        "wikidata_id": "Q31077262",
+        "imdb_id": null,
+        "wiki_language": "ar",
+        "release_year": 2015,
+        "kind": "series",
+        "language": "ar",
+        "elcinema_id": "2032376",
+        "review_url": "https://elcinema.com/work/2032376/",
+        "critic_rating": 7.5,
+        "rating_votes_lower_bound": 38,
+        "poster_url": "https://media0106.elcinema.com/uploads/_320x_ff352a5ab04c276667da86534af2ebab68ade07640bcebff765b622fb5ee22c1.jpg",
+        "production_country": "SY",
+        "rating_source": "ElCinema",
+        "rating_scale": 10,
+        "sexual_focus": false,
+        "sex_nudity": "occasional_mature",
+        "reviewed_at": "2026-10-28",
+        "warning_required": true,
+        "content_review_basis": "synopsis_and_genre",
+        "review_note": "Arabic synopsis and work genre reviewed; narrative is not principally erotic. Adult scenes may occur; not a scene-by-scene audit.",
+        "source_identity_check": "Arabic title, release year and work kind matched to the source page"
+      },
+      "watch_reason": "قد يناسب محبي الدراما السورية.",
+      "post_kind": "cinema"
     }
   },
   "image_requests": {
