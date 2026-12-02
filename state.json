@@ -19976,7 +19976,7 @@
       "day": "2026-12-02",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-02T22:00:57.612495Z",
-      "status": "content_ready",
+      "status": "image_ready",
       "created_at": "2026-12-02T22:00:57.612495Z",
       "image_attempts": 1,
       "idea": "Official tomorrow football fixtures 2026-12-03",
@@ -20020,14 +20020,26 @@
           }
         ],
         "date_mode": "tomorrow",
-        "checked_at": "2026-12-02T22:01:04.000790+00:00",
+        "checked_at": "2026-12-02T22:01:08.249605+00:00",
         "source_url": "https://www.football-data.org/",
         "sources": [
           "football-data.org",
           "UEFA.com"
         ]
       },
-      "source_url": "https://www.football-data.org/"
+      "source_url": "https://www.football-data.org/",
+      "hero_file": "2026-12-02-f717a7f544-art.jpg",
+      "image_file": "2026-12-02-f717a7f544-1.jpg",
+      "image_sha256": "a39c3618faaae23b0a87ad753d583df2f45c157f6f9e099fa632a9cc8ed3b3ac",
+      "image_dhash": "9c1d61056157178d",
+      "image_assets": [
+        {
+          "file": "2026-12-02-f717a7f544-1.jpg",
+          "sha256": "a39c3618faaae23b0a87ad753d583df2f45c157f6f9e099fa632a9cc8ed3b3ac"
+        }
+      ],
+      "football_template": "featured-centred-times-standings-v5",
+      "cinema_template": null
     }
   },
   "image_requests": {
