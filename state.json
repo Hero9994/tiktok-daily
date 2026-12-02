@@ -20140,7 +20140,11 @@
         }
       ],
       "football_template": null,
-      "cinema_template": "cinema-reference-reviewed-warning-v4"
+      "cinema_template": "cinema-reference-reviewed-warning-v4",
+      "image_url": "https://raw.githubusercontent.com/Hero9994/tiktok-daily/afe63e07d77a845260c09b153f1a03b3e00030dc/images/2026-12-02-54e2be51e3-1.jpg",
+      "image_urls": [
+        "https://raw.githubusercontent.com/Hero9994/tiktok-daily/afe63e07d77a845260c09b153f1a03b3e00030dc/images/2026-12-02-54e2be51e3-1.jpg"
+      ]
     }
   },
   "image_requests": {
