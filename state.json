@@ -20061,7 +20061,7 @@
       "due_at": "2026-12-02T22:01:43.602311Z",
       "status": "content_ready",
       "created_at": "2026-12-02T22:01:43.602311Z",
-      "image_attempts": 0,
+      "image_attempts": 1,
       "idea": "An abstract Syrian drama moodscape built from layered architectural shadows and a quiet, luminous central corridor.",
       "prompt": "Create original abstract cinematic artwork inspired by Syrian television drama: layered geometric shadows, subtle architectural forms, a luminous central corridor, and a restrained deep-blue and amber palette. No people, faces, logos, text, violence, or recognizable copyrighted imagery. Keep the focal elements within the upper 65% and central 80% of the frame, leaving the lower portion calm and uncluttered for an Arabic information panel.",
       "title": "عناية مشددة",
