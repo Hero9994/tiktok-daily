@@ -20281,9 +20281,120 @@
       "day": "2026-12-03",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-03T15:00:00Z",
-      "status": "planned",
+      "status": "content_ready",
       "created_at": "2026-12-03T13:09:26.146620Z",
-      "image_attempts": 0
+      "image_attempts": 0,
+      "idea": "An abstract glass atelier at the meeting point of romance and anti-war drama, expressed through delicate hand-drawn lines and contrasting colors.",
+      "prompt": "Create original abstract cinematic artwork inspired by an animated anti-war romantic drama: luminous glass forms and fine hand-drawn contours, with gentle warm hues meeting restrained cool tones to suggest tenderness amid conflict. Anime-influenced visual sensibility, entirely abstract, no people, no violence, no text, no logos, no recognizable characters, no poster imitation. Keep all focal elements within the upper 65% and central 80% of the frame; leave the lower area calm and uncluttered for an Arabic information panel.",
+      "title": "The Glassworker",
+      "caption": "تصميم أُعد بمساعدة الذكاء الاصطناعي.\n\nفيلم رسوم متحركة باكستاني من عام 2024، دراما رومانسية مناهضة للحرب، وبأسلوب رسوم متأثر بالأنمي.\n\n#أفلام #سينما #ترشيحات #ماذا_تشاهد #مسلسلات\n\nشاهدها على سيرفراتنا بجودة عالية وبدون تقطيع ⚡🏆",
+      "hashtags": [
+        "#أفلام",
+        "#سينما",
+        "#ترشيحات",
+        "#ماذا_تشاهد",
+        "#مسلسلات"
+      ],
+      "description": "فيلم رسوم متحركة باكستاني من عام 2024، دراما رومانسية مناهضة للحرب، وبأسلوب رسوم متأثر بالأنمي.",
+      "subject_id": "wikipedia-en:50042888",
+      "subject_title": "The Glassworker",
+      "summary": "فيلم رسوم متحركة باكستاني من عام 2024، دراما رومانسية مناهضة للحرب، وبأسلوب رسوم متأثر بالأنمي.",
+      "source_url": "https://en.wikipedia.org/wiki/The_Glassworker",
+      "cinema_details": {
+        "poster_url": "https://upload.wikimedia.org/wikipedia/en/d/dc/The_Glassworker_Official_Poster_2024.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "facts": [
+          {
+            "label": "نوع العمل",
+            "value": "فيلم"
+          },
+          {
+            "label": "سنة الإصدار",
+            "value": "2024"
+          },
+          {
+            "label": "المدة",
+            "value": "98 دقيقة"
+          },
+          {
+            "label": "بلد الإنتاج",
+            "value": "باكستان"
+          },
+          {
+            "label": "اللغة الأصلية",
+            "value": "الأردية"
+          },
+          {
+            "label": "تقييم Common Sense",
+            "value": "4 / 5"
+          }
+        ],
+        "genres": [
+          "فلم رسوم متحركة",
+          "فلم رومانسي",
+          "فيلم ضد الحرب"
+        ],
+        "cast": [
+          {
+            "name": "أنجلي موهيندرا",
+            "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anjli%20Mohindra%20in%202013.jpg?width=300",
+            "source_url": "https://www.wikidata.org/wiki/Q2850248"
+          },
+          {
+            "name": "Sacha Dhawan",
+            "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sacha%20Dhawan.jpg?width=300",
+            "source_url": "https://www.wikidata.org/wiki/Q351505"
+          },
+          {
+            "name": "أرت مالك",
+            "image_url": null,
+            "source_url": "https://www.wikidata.org/wiki/Q705644"
+          },
+          {
+            "name": "Mooroo",
+            "image_url": null,
+            "source_url": "https://www.wikidata.org/wiki/Q61746808"
+          }
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q24905214",
+        "tvmaze_url": null
+      },
+      "subject_wikidata": "Q24905214",
+      "subject_imdb": "tt5986440",
+      "subject_elcinema": null,
+      "cinema_review": {
+        "name": "The Glassworker",
+        "imdb_id": "tt5986440",
+        "kind": "film",
+        "review_url": "https://www.commonsensemedia.org/movie-reviews/the-glassworker",
+        "rating_source": "Common Sense Media",
+        "critic_rating": 4.0,
+        "rating_scale": 5,
+        "sex_nudity": "brief_romance_only",
+        "sexual_focus": false,
+        "review_note": "Automatic admission from the full editorial sexual-content guide; not a guarantee about every scene.",
+        "content_evidence": {
+          "source_url": "https://www.commonsensemedia.org/movie-reviews/the-glassworker",
+          "text": "Characters hold hands a few times. One kiss on the cheek. One \"I love you.\"",
+          "level": 1,
+          "sha256": "62209d8a5686d1d6378dabf1c0afa35116d19974cb20566275d4e651b182abb8"
+        },
+        "wikipedia_title": "The Glassworker",
+        "wikipedia_pageid": 50042888,
+        "wikidata_id": "Q24905214",
+        "wiki_language": "en",
+        "release_year": 2024,
+        "language": "en",
+        "production_country": null,
+        "poster_url": "https://upload.wikimedia.org/wikipedia/en/d/dc/The_Glassworker_Official_Poster_2024.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "identity_evidence": {
+          "source_url": "https://en.wikipedia.org/wiki/The_Glassworker",
+          "wikidata_url": "https://www.wikidata.org/wiki/Special:EntityData/Q24905214.json"
+        },
+        "reviewed_at": "2026-11-15",
+        "automatic_review": true
+      },
+      "watch_reason": "قد يناسب محبي الدراما الرومانسية المناهضة للحرب وأفلام الرسوم المتحركة.",
+      "post_kind": "cinema"
     }
   },
   "image_requests": {
