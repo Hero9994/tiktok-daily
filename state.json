@@ -20281,7 +20281,7 @@
       "day": "2026-12-03",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-03T15:00:00Z",
-      "status": "content_ready",
+      "status": "image_ready",
       "created_at": "2026-12-03T13:09:26.146620Z",
       "image_attempts": 1,
       "idea": "An abstract glass atelier at the meeting point of romance and anti-war drama, expressed through delicate hand-drawn lines and contrasting colors.",
@@ -20394,7 +20394,19 @@
         "automatic_review": true
       },
       "watch_reason": "قد يناسب محبي الدراما الرومانسية المناهضة للحرب وأفلام الرسوم المتحركة.",
-      "post_kind": "cinema"
+      "post_kind": "cinema",
+      "hero_file": "2026-12-03-970db1a032-art.jpg",
+      "image_file": "2026-12-03-970db1a032-1.jpg",
+      "image_sha256": "181309d26f57ed114746bee9fad9287cab892ce0268ed0d704d87f076eaa4e27",
+      "image_dhash": "32ba846f39333bd4",
+      "image_assets": [
+        {
+          "file": "2026-12-03-970db1a032-1.jpg",
+          "sha256": "181309d26f57ed114746bee9fad9287cab892ce0268ed0d704d87f076eaa4e27"
+        }
+      ],
+      "football_template": null,
+      "cinema_template": "cinema-reference-reviewed-warning-v4"
     }
   },
   "image_requests": {
