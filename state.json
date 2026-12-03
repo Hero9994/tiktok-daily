@@ -20164,9 +20164,92 @@
       "day": "2026-12-03",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-03T13:08:43.796831Z",
-      "status": "planned",
+      "status": "content_ready",
       "created_at": "2026-12-03T13:08:43.796831Z",
-      "image_attempts": 0
+      "image_attempts": 0,
+      "idea": "Official tomorrow football fixtures 2026-12-04",
+      "prompt": "An original black and gold football stadium illustration, illuminated field, gold particles, dramatic night atmosphere, empty space for schedule cards. No people, team badges, trophies, text or logos.",
+      "title": "مباريات الغد | 2026-12-04",
+      "caption": "صورة فنية خيالية مولّدة بالذكاء الاصطناعي.\n\nأبرز مباريات الغد 2026-12-04: 3 مواجهة ضمن الدوري الألماني، الدوري الفرنسي، الدوري الإيطالي. عرض المواعيد بتوقيت ألمانيا ومكة المكرمة. المواعيد بحسب football-data.org و UEFA.com وقابلة للتغيير.\n\n#مباريات_الغد #كرة_القدم #الدوري_الألماني #الدوري_الفرنسي #الدوري_الإيطالي\n\nشاهدها على سيرفراتنا بجودة عالية وبدون تقطيع ⚡🏆",
+      "hashtags": [
+        "#مباريات_الغد",
+        "#كرة_القدم",
+        "#الدوري_الألماني",
+        "#الدوري_الفرنسي",
+        "#الدوري_الإيطالي"
+      ],
+      "description": "أبرز مباريات الغد 2026-12-04: 3 مواجهة ضمن الدوري الألماني، الدوري الفرنسي، الدوري الإيطالي. عرض المواعيد بتوقيت ألمانيا ومكة المكرمة. المواعيد بحسب football-data.org و UEFA.com وقابلة للتغيير.",
+      "post_kind": "football",
+      "subject_id": "fixtures:2026-12-04",
+      "subject_title": "مباريات الغد | 2026-12-04",
+      "fixture_schedule": {
+        "selection": "editorial_featured",
+        "total_available": 4,
+        "selected_count": 3,
+        "excluded_count": 1,
+        "date": "2026-12-04",
+        "matches": [
+          {
+            "id": 565882,
+            "competition_code": "BL1",
+            "competition": "الدوري الألماني",
+            "home": "بايرن ميونخ",
+            "away": "بادربورن",
+            "home_crest": "https://crests.football-data.org/5.png",
+            "away_crest": "https://crests.football-data.org/29.png",
+            "kickoff_utc": "2026-12-04T19:30:00+00:00",
+            "germany_time": "20:30",
+            "germany_date": "2026-12-04",
+            "makkah_time": "22:30",
+            "makkah_date": "2026-12-04",
+            "home_original": "Bayern",
+            "away_original": "SC Paderborn",
+            "editorial_priority": 770
+          },
+          {
+            "id": 559609,
+            "competition_code": "FL1",
+            "competition": "الدوري الفرنسي",
+            "home": "تولوز",
+            "away": "باريس سان جيرمان",
+            "home_crest": "https://crests.football-data.org/511.png",
+            "away_crest": "https://crests.football-data.org/524.png",
+            "kickoff_utc": "2026-12-04T19:45:00+00:00",
+            "germany_time": "20:45",
+            "germany_date": "2026-12-04",
+            "makkah_time": "22:45",
+            "makkah_date": "2026-12-04",
+            "home_original": "Toulouse",
+            "away_original": "PSG",
+            "editorial_priority": 770
+          },
+          {
+            "id": 558502,
+            "competition_code": "SA",
+            "competition": "الدوري الإيطالي",
+            "home": "بولونيا",
+            "away": "روما",
+            "home_crest": "https://crests.football-data.org/103.png",
+            "away_crest": "https://crests.football-data.org/100.png",
+            "kickoff_utc": "2026-12-04T19:45:00+00:00",
+            "germany_time": "20:45",
+            "germany_date": "2026-12-04",
+            "makkah_time": "22:45",
+            "makkah_date": "2026-12-04",
+            "home_original": "Bologna",
+            "away_original": "Roma",
+            "editorial_priority": 620
+          }
+        ],
+        "date_mode": "tomorrow",
+        "checked_at": "2026-12-03T13:08:48.407560+00:00",
+        "source_url": "https://www.football-data.org/",
+        "sources": [
+          "football-data.org",
+          "UEFA.com"
+        ]
+      },
+      "source_url": "https://www.football-data.org/"
     }
   },
   "image_requests": {
