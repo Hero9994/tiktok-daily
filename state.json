@@ -20283,7 +20283,7 @@
       "day": "2026-12-03",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-03T15:00:00Z",
-      "status": "accepted",
+      "status": "sent",
       "created_at": "2026-12-03T13:09:26.146620Z",
       "image_attempts": 1,
       "idea": "An abstract glass atelier at the meeting point of romance and anti-war drama, expressed through delicate hand-drawn lines and contrasting colors.",
@@ -20421,8 +20421,10 @@
       "video_url": "https://raw.githubusercontent.com/Hero9994/tiktok-daily/b609c90aac3caf393ff2f5c6884850083867e614/videos/2026-12-03-970db1a032.mp4",
       "attempted_at": "2026-12-03T13:07:51.920544Z",
       "post_id": "6b116a2150865cf0573a2052",
-      "buffer_status": "scheduled",
-      "last_checked_at": "2026-12-03T13:35:58.735643Z"
+      "buffer_status": "sent",
+      "last_checked_at": "2026-12-03T21:48:13.623571Z",
+      "sent_at": "2026-12-03T15:01:57.690Z",
+      "external_link": "https://tiktok.com/@tk.player7/video/7715092968813743393"
     }
   },
   "image_requests": {
