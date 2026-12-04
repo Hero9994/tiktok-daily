@@ -2872,6 +2872,38 @@
       },
       "reviewed_at": "2026-11-17",
       "automatic_review": true
+    },
+    {
+      "name": "Lorne",
+      "imdb_id": "tt39847629",
+      "kind": "film",
+      "review_url": "https://www.commonsensemedia.org/movie-reviews/lorne",
+      "rating_source": "Common Sense Media",
+      "critic_rating": 4.0,
+      "rating_scale": 5,
+      "sex_nudity": "occasional_mature",
+      "sexual_focus": false,
+      "review_note": "Automatic admission from the full editorial sexual-content guide; not a guarantee about every scene.",
+      "content_evidence": {
+        "source_url": "https://www.commonsensemedia.org/movie-reviews/lorne",
+        "text": "Footage from a couple of suggestive SNL sketches, one of which shows a bunch of Italian restaurant waiters hitting on and touching a woman diner. Others include double-meaning jokes.",
+        "level": 1,
+        "sha256": "f88408af4f3b1df9527c9dc40eea52abcb05e4bde00592720e679fb0d7341106"
+      },
+      "wikipedia_title": "Lorne (film)",
+      "wikipedia_pageid": 82586239,
+      "wikidata_id": "Q138589517",
+      "wiki_language": "en",
+      "release_year": 2026,
+      "language": "en",
+      "production_country": null,
+      "poster_url": "https://upload.wikimedia.org/wikipedia/en/4/4c/Lorne_film_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "identity_evidence": {
+        "source_url": "https://en.wikipedia.org/wiki/Lorne_(film)",
+        "wikidata_url": "https://www.wikidata.org/wiki/Special:EntityData/Q138589517.json"
+      },
+      "reviewed_at": "2026-12-04",
+      "automatic_review": true
     }
   ]
 }
