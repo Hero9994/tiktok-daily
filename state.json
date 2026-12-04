@@ -20430,7 +20430,7 @@
       "day": "2026-12-04",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-04T13:00:00Z",
-      "status": "submitting",
+      "status": "accepted",
       "created_at": "2026-12-04T11:15:39.265327Z",
       "image_attempts": 1,
       "idea": "Official tomorrow football fixtures 2026-12-05",
@@ -20645,7 +20645,10 @@
       "music_file": "assets/audio/sports.m4a",
       "music_sha256": "2561bbcf312c40c690af495afe919a57cbd812ea2afd71ad9dcccbeba5543bfb",
       "video_url": "https://raw.githubusercontent.com/Hero9994/tiktok-daily/4d4038e165dbea8236f74695f9ebfb6e339c7adf/videos/2026-12-04-007317a8f1.mp4",
-      "attempted_at": "2026-12-04T11:14:12.460555Z"
+      "attempted_at": "2026-12-04T11:14:12.460555Z",
+      "post_id": "6b12a0fdc7c1bb0fce53e9ce",
+      "buffer_status": "scheduled",
+      "last_checked_at": "2026-12-04T11:16:14.027167Z"
     }
   },
   "image_requests": {
