@@ -20654,7 +20654,7 @@
       "day": "2026-12-04",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-04T15:00:00Z",
-      "status": "content_ready",
+      "status": "image_ready",
       "created_at": "2026-12-04T11:16:16.695395Z",
       "image_attempts": 1,
       "idea": "An abstract passage of light cutting through layered desert-toned geometry, evoking the mood of a war drama without depicting battle.",
@@ -20733,7 +20733,19 @@
         "source_identity_check": "Arabic title, release year and work kind matched to the source page"
       },
       "watch_reason": "قد يناسب محبي الدراما الحربية والسينما المصرية.",
-      "post_kind": "cinema"
+      "post_kind": "cinema",
+      "hero_file": "2026-12-04-7a667104ec-art.jpg",
+      "image_file": "2026-12-04-7a667104ec-1.jpg",
+      "image_sha256": "9e897d157ba042e98009aff99873792ca434d24acae5cf4d1447042847e8a998",
+      "image_dhash": "e094933b373d77dc",
+      "image_assets": [
+        {
+          "file": "2026-12-04-7a667104ec-1.jpg",
+          "sha256": "9e897d157ba042e98009aff99873792ca434d24acae5cf4d1447042847e8a998"
+        }
+      ],
+      "football_template": null,
+      "cinema_template": "cinema-reference-reviewed-warning-v4"
     }
   },
   "image_requests": {
