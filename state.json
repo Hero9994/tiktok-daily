@@ -20978,7 +20978,7 @@
       "due_at": "2026-12-05T15:00:00Z",
       "status": "content_ready",
       "created_at": "2026-12-05T11:11:02.064675Z",
-      "image_attempts": 0,
+      "image_attempts": 1,
       "idea": "A whimsical transition from enchanted wilderness to a bustling storybook city, rendered as original abstract fantasy art.",
       "prompt": "Create original abstract cinematic art inspired by animated fantasy adventure: a layered forest of oversized teal leaves blending into a distant whimsical city, with soft glowing mist, tiny floating lights, and a few abstract creature-like shapes made of simple colors. Dreamlike, adventurous, richly textured, no characters or people, no logos, no readable text, no violence, and no imitation of existing artwork. Keep all focal elements within the upper 65% and central 80% of the frame; leave the bottom 35% calm and uncluttered for an Arabic information panel.",
       "title": "هيلدا",
