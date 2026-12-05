@@ -20978,7 +20978,7 @@
       "day": "2026-12-05",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-05T15:00:00Z",
-      "status": "accepted",
+      "status": "sent",
       "created_at": "2026-12-05T11:11:02.064675Z",
       "image_attempts": 1,
       "idea": "A whimsical transition from enchanted wilderness to a bustling storybook city, rendered as original abstract fantasy art.",
@@ -21107,8 +21107,10 @@
       "video_url": "https://raw.githubusercontent.com/Hero9994/tiktok-daily/857ad675975147742e1de589494c2f2e1a4f6933/videos/2026-12-05-703992a2ef.mp4",
       "attempted_at": "2026-12-05T11:09:29.621916Z",
       "post_id": "6b13f16387057e4ad9cc9035",
-      "buffer_status": "scheduled",
-      "last_checked_at": "2026-12-05T11:11:31.198172Z"
+      "buffer_status": "sent",
+      "last_checked_at": "2026-12-05T19:07:34.571742Z",
+      "sent_at": "2026-12-05T15:01:48.335Z",
+      "external_link": "https://tiktok.com/@tk.player7/video/7715835101644360999"
     }
   },
   "image_requests": {
