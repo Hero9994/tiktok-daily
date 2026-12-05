@@ -20976,7 +20976,7 @@
       "day": "2026-12-05",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-05T15:00:00Z",
-      "status": "content_ready",
+      "status": "image_ready",
       "created_at": "2026-12-05T11:11:02.064675Z",
       "image_attempts": 1,
       "idea": "A whimsical transition from enchanted wilderness to a bustling storybook city, rendered as original abstract fantasy art.",
@@ -21080,7 +21080,19 @@
         "release_year": 2018
       },
       "watch_reason": "قد يناسب محبي مغامرات الرسوم المتحركة وعوالم الخيال.",
-      "post_kind": "cinema"
+      "post_kind": "cinema",
+      "hero_file": "2026-12-05-703992a2ef-art.jpg",
+      "image_file": "2026-12-05-703992a2ef-1.jpg",
+      "image_sha256": "65cca8709f2c15e9fbe0b585c6f98c48218b244443ae8561b94675b0fe1bfd12",
+      "image_dhash": "a6a499363a383cd4",
+      "image_assets": [
+        {
+          "file": "2026-12-05-703992a2ef-1.jpg",
+          "sha256": "65cca8709f2c15e9fbe0b585c6f98c48218b244443ae8561b94675b0fe1bfd12"
+        }
+      ],
+      "football_template": null,
+      "cinema_template": "cinema-reference-reviewed-warning-v4"
     }
   },
   "image_requests": {
