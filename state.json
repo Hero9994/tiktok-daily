@@ -21116,7 +21116,7 @@
       "day": "2026-12-06",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-06T18:14:24.012555Z",
-      "status": "content_ready",
+      "status": "image_ready",
       "created_at": "2026-12-06T18:14:24.012555Z",
       "image_attempts": 1,
       "idea": "A layered visual time corridor where Alexandria’s architectural silhouettes shift across a century of social change.",
@@ -21185,7 +21185,19 @@
         "source_identity_check": "Arabic title, release year and work kind matched to the source page"
       },
       "watch_reason": "قد يناسب محبي الدراما التاريخية والحكايات التي ترصد تحولات المجتمع عبر الزمن.",
-      "post_kind": "cinema"
+      "post_kind": "cinema",
+      "hero_file": "2026-12-06-340f38435a-art.jpg",
+      "image_file": "2026-12-06-340f38435a-1.jpg",
+      "image_sha256": "b2259122371f82084e49ac8aa4963ab6afb98c83e6322eb074f477984110952c",
+      "image_dhash": "e0889475793131b9",
+      "image_assets": [
+        {
+          "file": "2026-12-06-340f38435a-1.jpg",
+          "sha256": "b2259122371f82084e49ac8aa4963ab6afb98c83e6322eb074f477984110952c"
+        }
+      ],
+      "football_template": null,
+      "cinema_template": "cinema-reference-reviewed-warning-v4"
     }
   },
   "image_requests": {
