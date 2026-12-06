@@ -21116,7 +21116,7 @@
       "day": "2026-12-06",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-06T18:14:24.012555Z",
-      "status": "accepted",
+      "status": "sent",
       "created_at": "2026-12-06T18:14:24.012555Z",
       "image_attempts": 1,
       "idea": "A layered visual time corridor where Alexandria’s architectural silhouettes shift across a century of social change.",
@@ -21210,8 +21210,10 @@
       "video_url": "https://raw.githubusercontent.com/Hero9994/tiktok-daily/36db9f2a76414435ba665c49177b461d8b23b8f2/videos/2026-12-06-340f38435a.mp4",
       "attempted_at": "2026-12-06T18:12:51.189222Z",
       "post_id": "6b15a61cb623788d98c762a0",
-      "buffer_status": "sending",
-      "last_checked_at": "2026-12-06T18:15:03.494330Z"
+      "buffer_status": "sent",
+      "last_checked_at": "2026-12-06T19:04:30.394910Z",
+      "sent_at": "2026-12-06T18:16:36.286Z",
+      "external_link": "https://tiktok.com/@tk.player7/video/7716256240321547559"
     }
   },
   "image_requests": {
