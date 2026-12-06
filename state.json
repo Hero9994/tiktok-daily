@@ -21116,9 +21116,76 @@
       "day": "2026-12-06",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-06T18:14:24.012555Z",
-      "status": "planned",
+      "status": "content_ready",
       "created_at": "2026-12-06T18:14:24.012555Z",
-      "image_attempts": 0
+      "image_attempts": 0,
+      "idea": "A layered visual time corridor where Alexandria’s architectural silhouettes shift across a century of social change.",
+      "prompt": "Create original abstract cinematic artwork inspired by an Egyptian historical drama spanning 1918 to 2018. Show a dreamlike corridor of elegant, fictional Alexandria palace-inspired arches and balconies, with subtle shifts in color and architecture suggesting a century of social change. Use warm sepia blending into deep blue and muted gold, atmospheric light, refined filmic composition. No people, no text, no logos, no recognizable landmarks or copyrighted characters. Keep all focal elements within the upper 65% and central 80% of the frame; leave the lower area visually calm for an Arabic information panel.",
+      "title": "أهو ده اللي صار",
+      "caption": "تنبيه: قد يتضمن العمل مشاهد غير مناسبة\n\nتصميم أُعد بمساعدة الذكاء الاصطناعي.\n\nمسلسل مصري تدور أحداثه بين 1918 و2018، ويرصد شخصيات وتغيرات اجتماعية في مصر، معظمها في الإسكندرية، على خلفية أحداث تاريخية مثل ثورة 1919.\n\n#مسلسلات #سينما #ترشيحات #أفلام #ماذا_تشاهد\n\nشاهدها على سيرفراتنا بجودة عالية وبدون تقطيع ⚡🏆",
+      "hashtags": [
+        "#مسلسلات",
+        "#سينما",
+        "#ترشيحات",
+        "#أفلام",
+        "#ماذا_تشاهد"
+      ],
+      "description": "مسلسل مصري تدور أحداثه بين 1918 و2018، ويرصد شخصيات وتغيرات اجتماعية في مصر، معظمها في الإسكندرية، على خلفية أحداث تاريخية مثل ثورة 1919.",
+      "subject_id": "wikipedia-ar:7073099",
+      "subject_title": "أهو ده اللي صار (مسلسل)",
+      "summary": "مسلسل مصري تدور أحداثه بين 1918 و2018، ويرصد شخصيات وتغيرات اجتماعية في مصر، معظمها في الإسكندرية، على خلفية أحداث تاريخية مثل ثورة 1919.",
+      "source_url": "https://ar.wikipedia.org/wiki/%D8%A3%D9%87%D9%88_%D8%AF%D9%87_%D8%A7%D9%84%D9%84%D9%8A_%D8%B5%D8%A7%D8%B1_(%D9%85%D8%B3%D9%84%D8%B3%D9%84)",
+      "cinema_details": {
+        "poster_url": "https://media0106.elcinema.com/uploads/_320x_00b751a27b0353f640f91cf4b0c7d6a59b505f283946aa22320643fca72c203a.jpg",
+        "facts": [
+          {
+            "label": "نوع العمل",
+            "value": "مسلسل"
+          },
+          {
+            "label": "سنة الإصدار",
+            "value": "2019"
+          },
+          {
+            "label": "تقييم السينما.كوم",
+            "value": "8.5 / 10"
+          }
+        ],
+        "genres": [],
+        "cast": [],
+        "source_url": "https://www.wikidata.org/wiki/Q82322266",
+        "tvmaze_url": null
+      },
+      "subject_wikidata": "Q82322266",
+      "subject_imdb": null,
+      "subject_elcinema": "2049443",
+      "cinema_review": {
+        "wikipedia_title": "أهو ده اللي صار (مسلسل)",
+        "wikipedia_pageid": 7073099,
+        "wikidata_id": "Q82322266",
+        "imdb_id": null,
+        "wiki_language": "ar",
+        "release_year": 2019,
+        "kind": "series",
+        "language": "ar",
+        "elcinema_id": "2049443",
+        "review_url": "https://elcinema.com/work/2049443/",
+        "critic_rating": 8.5,
+        "rating_votes_lower_bound": 137,
+        "poster_url": "https://media0106.elcinema.com/uploads/_320x_00b751a27b0353f640f91cf4b0c7d6a59b505f283946aa22320643fca72c203a.jpg",
+        "production_country": "EG",
+        "rating_source": "ElCinema",
+        "rating_scale": 10,
+        "sexual_focus": false,
+        "sex_nudity": "occasional_mature",
+        "reviewed_at": "2026-10-28",
+        "warning_required": true,
+        "content_review_basis": "synopsis_and_genre",
+        "review_note": "Arabic synopsis and work genre reviewed; narrative is not principally erotic. Adult scenes may occur; not a scene-by-scene audit.",
+        "source_identity_check": "Arabic title, release year and work kind matched to the source page"
+      },
+      "watch_reason": "قد يناسب محبي الدراما التاريخية والحكايات التي ترصد تحولات المجتمع عبر الزمن.",
+      "post_kind": "cinema"
     }
   },
   "image_requests": {
