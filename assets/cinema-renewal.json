@@ -1,126 +1,6 @@
 {
-  "next_page": 2,
+  "next_page": 3,
   "attempted": {
-    "https://www.commonsensemedia.org/movie-reviews/the-dust-bowl": {
-      "day": "2026-11-05",
-      "result": "rejected",
-      "reason": "Editorial source lacks canonical IMDb identity"
-    },
-    "https://www.commonsensemedia.org/movie-reviews/pets-united": {
-      "day": "2026-11-05",
-      "result": "rejected",
-      "reason": "Below editorial quality threshold"
-    },
-    "https://www.commonsensemedia.org/movie-reviews/pink-wall": {
-      "day": "2026-11-05",
-      "result": "rejected",
-      "reason": "Below editorial quality threshold"
-    },
-    "https://www.commonsensemedia.org/movie-reviews/any-day-now": {
-      "day": "2026-11-05",
-      "result": "rejected",
-      "reason": "Below editorial quality threshold"
-    },
-    "https://www.commonsensemedia.org/movie-reviews/rags": {
-      "day": "2026-11-05",
-      "result": "rejected",
-      "reason": "Below editorial quality threshold"
-    },
-    "https://www.commonsensemedia.org/movie-reviews/the-case-against-8": {
-      "day": "2026-11-05",
-      "result": "rejected",
-      "reason": "Editorial source lacks canonical IMDb identity"
-    },
-    "https://www.commonsensemedia.org/movie-reviews/transcendence": {
-      "day": "2026-11-05",
-      "result": "rejected",
-      "reason": "Below editorial quality threshold"
-    },
-    "https://www.commonsensemedia.org/movie-reviews/judas-and-the-black-messiah": {
-      "day": "2026-11-05",
-      "result": "rejected",
-      "reason": "Below editorial quality threshold"
-    },
-    "https://www.commonsensemedia.org/movie-reviews/portrait-of-a-lady-on-fire": {
-      "day": "2026-11-05",
-      "result": "rejected",
-      "reason": "Sexual-content guide needs manual review"
-    },
-    "https://www.commonsensemedia.org/movie-reviews/keith": {
-      "day": "2026-11-05",
-      "result": "rejected",
-      "reason": "Below editorial quality threshold"
-    },
-    "https://www.commonsensemedia.org/movie-reviews/tiny-toon-adventures-how-i-spent-my-vacation": {
-      "day": "2026-11-05",
-      "result": "rejected",
-      "reason": "Below editorial quality threshold"
-    },
-    "https://www.commonsensemedia.org/movie-reviews/the-way-way-back": {
-      "day": "2026-11-05",
-      "result": "rejected",
-      "reason": "Editorial source lacks canonical IMDb identity"
-    },
-    "https://www.commonsensemedia.org/movie-reviews/200-cigarettes": {
-      "day": "2026-11-06",
-      "result": "rejected",
-      "reason": "Below editorial quality threshold"
-    },
-    "https://www.commonsensemedia.org/movie-reviews/playmobil-the-movie": {
-      "day": "2026-11-06",
-      "result": "rejected",
-      "reason": "Below editorial quality threshold"
-    },
-    "https://www.commonsensemedia.org/movie-reviews/ploey": {
-      "day": "2026-11-06",
-      "result": "rejected",
-      "reason": "Below editorial quality threshold"
-    },
-    "https://www.commonsensemedia.org/movie-reviews/tucker-dale-vs-evil": {
-      "day": "2026-11-06",
-      "result": "rejected",
-      "reason": "Editorial source lacks canonical IMDb identity"
-    },
-    "https://www.commonsensemedia.org/movie-reviews/free-to-be-you-and-me": {
-      "day": "2026-11-06",
-      "result": "rejected",
-      "reason": "Editorial source lacks canonical IMDb identity"
-    },
-    "https://www.commonsensemedia.org/movie-reviews/almost-angels": {
-      "day": "2026-11-06",
-      "result": "rejected",
-      "reason": "Older than age limit without verified Top 200 evidence"
-    },
-    "https://www.commonsensemedia.org/movie-reviews/debunkers-inc": {
-      "day": "2026-11-06",
-      "result": "rejected",
-      "reason": "Below editorial quality threshold"
-    },
-    "https://www.commonsensemedia.org/movie-reviews/a-little-help": {
-      "day": "2026-11-06",
-      "result": "rejected",
-      "reason": "Below editorial quality threshold"
-    },
-    "https://www.commonsensemedia.org/movie-reviews/joker": {
-      "day": "2026-11-06",
-      "result": "rejected",
-      "reason": "Sexual-content guide needs manual review"
-    },
-    "https://www.commonsensemedia.org/movie-reviews/2hrs": {
-      "day": "2026-11-06",
-      "result": "rejected",
-      "reason": "Below editorial quality threshold"
-    },
-    "https://www.commonsensemedia.org/movie-reviews/boathouse-detectives": {
-      "day": "2026-11-06",
-      "result": "rejected",
-      "reason": "Editorial source lacks canonical IMDb identity"
-    },
-    "https://www.commonsensemedia.org/movie-reviews/the-warrior-queen-of-jhansi": {
-      "day": "2026-11-06",
-      "result": "rejected",
-      "reason": "Below editorial quality threshold"
-    },
     "https://www.commonsensemedia.org/movie-reviews/space-chimps-2-zartog-strikes-back": {
       "day": "2026-11-07",
       "result": "rejected",
@@ -1320,22 +1200,82 @@
       "day": "2026-12-05",
       "result": "rejected",
       "reason": "No matching Wikipedia/Wikidata/IMDb identity"
+    },
+    "https://www.commonsensemedia.org/movie-reviews/tell-it-like-a-woman": {
+      "day": "2026-12-07",
+      "result": "rejected",
+      "reason": "Below editorial quality threshold"
+    },
+    "https://www.commonsensemedia.org/movie-reviews/scream-vi": {
+      "day": "2026-12-07",
+      "result": "rejected",
+      "reason": "Below editorial quality threshold"
+    },
+    "https://www.commonsensemedia.org/movie-reviews/attack-on-titan": {
+      "day": "2026-12-07",
+      "result": "rejected",
+      "reason": "Below editorial quality threshold"
+    },
+    "https://www.commonsensemedia.org/movie-reviews/an-inconvenient-love": {
+      "day": "2026-12-07",
+      "result": "rejected",
+      "reason": "Below editorial quality threshold"
+    },
+    "https://www.commonsensemedia.org/movie-reviews/shopping": {
+      "day": "2026-12-07",
+      "result": "rejected",
+      "reason": "Sexual-content guide needs manual review"
+    },
+    "https://www.commonsensemedia.org/movie-reviews/wildflower": {
+      "day": "2026-12-07",
+      "result": "rejected",
+      "reason": "Below editorial quality threshold"
+    },
+    "https://www.commonsensemedia.org/movie-reviews/one-year-off": {
+      "day": "2026-12-07",
+      "result": "rejected",
+      "reason": "Below editorial quality threshold"
+    },
+    "https://www.commonsensemedia.org/movie-reviews/disquiet": {
+      "day": "2026-12-07",
+      "result": "rejected",
+      "reason": "Below editorial quality threshold"
+    },
+    "https://www.commonsensemedia.org/movie-reviews/the-watermelon-woman": {
+      "day": "2026-12-07",
+      "result": "rejected",
+      "reason": "Editorial source lacks canonical IMDb identity"
+    },
+    "https://www.commonsensemedia.org/movie-reviews/dead-shot": {
+      "day": "2026-12-07",
+      "result": "rejected",
+      "reason": "Below editorial quality threshold"
+    },
+    "https://www.commonsensemedia.org/movie-reviews/free-puppies": {
+      "day": "2026-12-07",
+      "result": "rejected",
+      "reason": "No matching Wikipedia/Wikidata/IMDb identity"
+    },
+    "https://www.commonsensemedia.org/movie-reviews/kangaroo-valley": {
+      "day": "2026-12-07",
+      "result": "rejected",
+      "reason": "Editorial source lacks canonical IMDb identity"
     }
   },
-  "last_run": "2026-12-05",
-  "no_addition_runs": 0,
+  "last_run": "2026-12-07",
+  "no_addition_runs": 1,
   "last_report": {
     "status": "checked",
-    "day": "2026-12-05",
+    "day": "2026-12-07",
     "checked": 12,
-    "added": 2,
+    "added": 0,
     "source_errors": 0,
     "inventory": {
-      "total": 87,
-      "arabic": 53,
+      "total": 86,
+      "arabic": 52,
       "foreign": 34,
       "films": 37,
-      "series": 50
+      "series": 49
     },
     "extra_openai_requests": 0,
     "needs_attention": false
