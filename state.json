@@ -21341,7 +21341,12 @@
       "image_url": "https://raw.githubusercontent.com/Hero9994/tiktok-daily/5dabd0830d2edf6195de93ae0e645059ddc2daa4/images/2026-12-08-67dce946a2-1.jpg",
       "image_urls": [
         "https://raw.githubusercontent.com/Hero9994/tiktok-daily/5dabd0830d2edf6195de93ae0e645059ddc2daa4/images/2026-12-08-67dce946a2-1.jpg"
-      ]
+      ],
+      "video_file": "2026-12-08-67dce946a2.mp4",
+      "video_sha256": "ed5ee8a664c73d596dc32075169649fac4504ba7675ec3998133c27e1420e8bf",
+      "video_fingerprint": "a39a679ea68d21a22cc59567b43d4f5b36951ef9a19815040ae1c8ef6c4c023e",
+      "music_file": "assets/audio/sports.m4a",
+      "music_sha256": "2561bbcf312c40c690af495afe919a57cbd812ea2afd71ad9dcccbeba5543bfb"
     }
   },
   "image_requests": {
