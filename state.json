@@ -21357,7 +21357,7 @@
       "day": "2026-12-08",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-08T20:52:50.331619Z",
-      "status": "content_ready",
+      "status": "image_ready",
       "created_at": "2026-12-08T20:52:50.331619Z",
       "image_attempts": 1,
       "idea": "A moonlit paper landscape where musical strings weave glowing origami shapes through a dreamlike Japanese-inspired world.",
@@ -21432,7 +21432,19 @@
         "release_year": 2016
       },
       "watch_reason": "قد يعجب محبي الفانتازيا والرسوم المتحركة بتقنية إيقاف الحركة.",
-      "post_kind": "cinema"
+      "post_kind": "cinema",
+      "hero_file": "2026-12-08-1d55e97002-art.jpg",
+      "image_file": "2026-12-08-1d55e97002-1.jpg",
+      "image_sha256": "8011999d517995745a17df3c3d04835616375acd57a8cec24f875c52cf91754c",
+      "image_dhash": "a08c923d2f3638fa",
+      "image_assets": [
+        {
+          "file": "2026-12-08-1d55e97002-1.jpg",
+          "sha256": "8011999d517995745a17df3c3d04835616375acd57a8cec24f875c52cf91754c"
+        }
+      ],
+      "football_template": null,
+      "cinema_template": "cinema-reference-reviewed-warning-v4"
     }
   },
   "image_requests": {
