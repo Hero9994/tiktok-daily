@@ -21644,7 +21644,7 @@
       "day": "2026-12-09",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-09T21:42:35.598166Z",
-      "status": "content_ready",
+      "status": "image_ready",
       "created_at": "2026-12-09T21:42:35.598166Z",
       "image_attempts": 1,
       "idea": "An abstract study of dramatic tension through four colored beams converging around a suspended glass prism, evoking an international cinematic collaboration.",
@@ -21733,7 +21733,19 @@
         "source_identity_check": "Arabic title, release year and work kind matched to the source page"
       },
       "watch_reason": "قد يناسب محبي الدراما والأفلام ذات الإنتاج الدولي المشترك.",
-      "post_kind": "cinema"
+      "post_kind": "cinema",
+      "hero_file": "2026-12-09-d550fd6901-art.jpg",
+      "image_file": "2026-12-09-d550fd6901-1.jpg",
+      "image_sha256": "cef72456094b2421b28035b36e4c2786950698c0ff23cbcbe12d3a984a1e2932",
+      "image_dhash": "6c8c83387a3a58cc",
+      "image_assets": [
+        {
+          "file": "2026-12-09-d550fd6901-1.jpg",
+          "sha256": "cef72456094b2421b28035b36e4c2786950698c0ff23cbcbe12d3a984a1e2932"
+        }
+      ],
+      "football_template": null,
+      "cinema_template": "cinema-reference-reviewed-warning-v4"
     }
   },
   "image_requests": {
