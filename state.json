@@ -21754,7 +21754,8 @@
       "video_sha256": "5a4168661e81b6ec26b67411be0a792a9bdde52797b2dbb29f6e5deaf738aa0e",
       "video_fingerprint": "6ec30260d5d668f98ec835f19200fb31d1ed4c5b200e1f1499339a0e65d960b2",
       "music_file": "assets/audio/cinema.m4a",
-      "music_sha256": "683b8a564f9bfd66da503ca0a0c63a8d096e2eba004bbf2aec4a9e164b2b86cd"
+      "music_sha256": "683b8a564f9bfd66da503ca0a0c63a8d096e2eba004bbf2aec4a9e164b2b86cd",
+      "video_url": "https://raw.githubusercontent.com/Hero9994/tiktok-daily/118491065e05b39ce49d8ebec26c59baf9fad871/videos/2026-12-09-d550fd6901.mp4"
     }
   },
   "image_requests": {
