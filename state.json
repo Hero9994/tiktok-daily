@@ -21646,7 +21646,7 @@
       "due_at": "2026-12-09T21:42:35.598166Z",
       "status": "content_ready",
       "created_at": "2026-12-09T21:42:35.598166Z",
-      "image_attempts": 0,
+      "image_attempts": 1,
       "idea": "An abstract study of dramatic tension through four colored beams converging around a suspended glass prism, evoking an international cinematic collaboration.",
       "prompt": "Create original abstract cinematic artwork inspired by the drama genre: a translucent glass prism centered among four distinct beams of light in muted Egyptian-inspired sand, deep blue, burgundy, and amber tones. Evoke dramatic tension through contrast and atmosphere, without depicting a specific story. Keep all focal elements within the central 80% and upper 65% of the frame, leaving the lower area visually quiet for an Arabic information panel. No people, text, logos, violence, or recognizable copyrighted characters; not a poster imitation.",
       "title": "اشتباك",
