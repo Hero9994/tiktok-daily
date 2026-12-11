@@ -21959,7 +21959,7 @@
       "day": "2026-12-11",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-11T21:24:30.907140Z",
-      "status": "submitting",
+      "status": "accepted",
       "created_at": "2026-12-11T21:24:30.907140Z",
       "image_attempts": 1,
       "idea": "An intimate, atmospheric still life of a bustling neighborhood sandwich kitchen, balancing culinary warmth with the pressure of a chaotic service.",
@@ -22088,7 +22088,10 @@
       "music_file": "assets/audio/cinema.m4a",
       "music_sha256": "683b8a564f9bfd66da503ca0a0c63a8d096e2eba004bbf2aec4a9e164b2b86cd",
       "video_url": "https://raw.githubusercontent.com/Hero9994/tiktok-daily/cbbf2eb3a07f3327244428e2ea8871ccab7026a1/videos/2026-12-11-8c184a67a3.mp4",
-      "attempted_at": "2026-12-11T21:22:59.161650Z"
+      "attempted_at": "2026-12-11T21:22:59.161650Z",
+      "post_id": "6b1c6a2c493a6639d497fb28",
+      "buffer_status": "sending",
+      "last_checked_at": "2026-12-11T21:25:11.087435Z"
     }
   },
   "image_requests": {
