@@ -22364,9 +22364,84 @@
       "day": "2026-12-12",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-12T15:00:00Z",
-      "status": "planned",
+      "status": "content_ready",
       "created_at": "2026-12-12T11:30:46.556821Z",
-      "image_attempts": 0
+      "image_attempts": 0,
+      "idea": "An abstract cinematic composition linking two generations of love across a shifting map of the Arab world.",
+      "prompt": "Create original abstract cinematic artwork inspired by an Arabic television drama about intertwined love stories across Syria, Lebanon, Egypt, and the wider Arab world. Use layered translucent map-like contours, a subtle documentary-film frame motif, and intersecting warm and cool light paths to suggest memory, distance, and political change. No people, violence, text, logos, or recognizable copyrighted imagery. Keep all focal elements within the upper 65% and central 80% of the frame, leaving the lower area quiet for an Arabic information panel.",
+      "title": "حلاوة الروح",
+      "caption": "تنبيه: قد يتضمن العمل مشاهد غير مناسبة\n\nتصميم أُعد بمساعدة الذكاء الاصطناعي.\n\nمسلسل درامي عربي مشترك تتقاطع فيه قصة حب لشابين سوريين عائدين لتصوير فيلم وثائقي مع حكاية حب قديمة بين صحفي مصري وصحفية لبنانية.\n\n#مسلسلات #ترشيحات #ماذا_تشاهد #أفلام #سينما\n\nشاهدها على سيرفراتنا بجودة عالية وبدون تقطيع ⚡🏆",
+      "hashtags": [
+        "#مسلسلات",
+        "#ترشيحات",
+        "#ماذا_تشاهد",
+        "#أفلام",
+        "#سينما"
+      ],
+      "description": "مسلسل درامي عربي مشترك تتقاطع فيه قصة حب لشابين سوريين عائدين لتصوير فيلم وثائقي مع حكاية حب قديمة بين صحفي مصري وصحفية لبنانية.",
+      "subject_id": "wikipedia-ar:2182036",
+      "subject_title": "حلاوة الروح",
+      "summary": "مسلسل درامي عربي مشترك تتقاطع فيه قصة حب لشابين سوريين عائدين لتصوير فيلم وثائقي مع حكاية حب قديمة بين صحفي مصري وصحفية لبنانية.",
+      "source_url": "https://ar.wikipedia.org/wiki/%D8%AD%D9%84%D8%A7%D9%88%D8%A9_%D8%A7%D9%84%D8%B1%D9%88%D8%AD",
+      "cinema_details": {
+        "poster_url": "https://media0106.elcinema.com/uploads/_320x_c9202a34f2ac97a11a8091fd8426c97866aa250363f06e639e5845311d515c68.jpg",
+        "facts": [
+          {
+            "label": "نوع العمل",
+            "value": "مسلسل"
+          },
+          {
+            "label": "بلد الإنتاج",
+            "value": "سوريا"
+          },
+          {
+            "label": "سنة الإصدار",
+            "value": "2014"
+          },
+          {
+            "label": "تقييم السينما.كوم",
+            "value": "7.6 / 10"
+          }
+        ],
+        "genres": [
+          "دراما",
+          "مسلسل جريمة",
+          "رومانسي"
+        ],
+        "cast": [],
+        "source_url": "https://www.wikidata.org/wiki/Q20401637",
+        "tvmaze_url": null
+      },
+      "subject_wikidata": "Q20401637",
+      "subject_imdb": null,
+      "subject_elcinema": "2029990",
+      "cinema_review": {
+        "wikipedia_title": "حلاوة الروح",
+        "wikipedia_pageid": 2182036,
+        "wikidata_id": "Q20401637",
+        "imdb_id": null,
+        "wiki_language": "ar",
+        "release_year": 2014,
+        "kind": "series",
+        "language": "ar",
+        "elcinema_id": "2029990",
+        "review_url": "https://elcinema.com/work/2029990/",
+        "critic_rating": 7.6,
+        "rating_votes_lower_bound": 28,
+        "poster_url": "https://media0106.elcinema.com/uploads/_320x_c9202a34f2ac97a11a8091fd8426c97866aa250363f06e639e5845311d515c68.jpg",
+        "production_country": "SY",
+        "rating_source": "ElCinema",
+        "rating_scale": 10,
+        "sexual_focus": false,
+        "sex_nudity": "occasional_mature",
+        "reviewed_at": "2026-10-28",
+        "warning_required": true,
+        "content_review_basis": "synopsis_and_genre",
+        "review_note": "Arabic synopsis and work genre reviewed; narrative is not principally erotic. Adult scenes may occur; not a scene-by-scene audit.",
+        "source_identity_check": "Arabic title, release year and work kind matched to the source page"
+      },
+      "watch_reason": "قد يناسب محبي الدراما العربية التي تمزج قصص الحب بتحولات المنطقة.",
+      "post_kind": "cinema"
     }
   },
   "image_requests": {
