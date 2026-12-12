@@ -22364,7 +22364,7 @@
       "day": "2026-12-12",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-12T15:00:00Z",
-      "status": "content_ready",
+      "status": "image_ready",
       "created_at": "2026-12-12T11:30:46.556821Z",
       "image_attempts": 1,
       "idea": "An abstract cinematic composition linking two generations of love across a shifting map of the Arab world.",
@@ -22441,7 +22441,19 @@
         "source_identity_check": "Arabic title, release year and work kind matched to the source page"
       },
       "watch_reason": "قد يناسب محبي الدراما العربية التي تمزج قصص الحب بتحولات المنطقة.",
-      "post_kind": "cinema"
+      "post_kind": "cinema",
+      "hero_file": "2026-12-12-284d8b5e51-art.jpg",
+      "image_file": "2026-12-12-284d8b5e51-1.jpg",
+      "image_sha256": "fbbaa327b421cb5ad9529fb03d46a53fd769c9b3f24e046442775a2ed6271d29",
+      "image_dhash": "c498a475393131f1",
+      "image_assets": [
+        {
+          "file": "2026-12-12-284d8b5e51-1.jpg",
+          "sha256": "fbbaa327b421cb5ad9529fb03d46a53fd769c9b3f24e046442775a2ed6271d29"
+        }
+      ],
+      "football_template": null,
+      "cinema_template": "cinema-reference-reviewed-warning-v4"
     }
   },
   "image_requests": {
