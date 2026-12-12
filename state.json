@@ -22366,7 +22366,7 @@
       "due_at": "2026-12-12T15:00:00Z",
       "status": "content_ready",
       "created_at": "2026-12-12T11:30:46.556821Z",
-      "image_attempts": 0,
+      "image_attempts": 1,
       "idea": "An abstract cinematic composition linking two generations of love across a shifting map of the Arab world.",
       "prompt": "Create original abstract cinematic artwork inspired by an Arabic television drama about intertwined love stories across Syria, Lebanon, Egypt, and the wider Arab world. Use layered translucent map-like contours, a subtle documentary-film frame motif, and intersecting warm and cool light paths to suggest memory, distance, and political change. No people, violence, text, logos, or recognizable copyrighted imagery. Keep all focal elements within the upper 65% and central 80% of the frame, leaving the lower area quiet for an Arabic information panel.",
       "title": "حلاوة الروح",
