@@ -22579,7 +22579,7 @@
       "due_at": "2026-12-13T18:26:56.273635Z",
       "status": "content_ready",
       "created_at": "2026-12-13T18:26:56.273635Z",
-      "image_attempts": 0,
+      "image_attempts": 1,
       "idea": "A high-speed study of engineering ambition, rendered as a sculptural clash of track curves, blueprints, and metallic light.",
       "prompt": "Create original abstract cinematic art inspired by a biographical motorsport drama: sweeping racetrack curves meet layered blueprint-like geometry and polished metal forms, with contrasting warm and cool light suggesting engineering ambition and competition. No cars with recognizable designs, no people, no logos, no text, no violence. Keep all focal elements within the upper 65% and central 80% of the frame, leaving the lower area calm and uncluttered for an Arabic information panel.",
       "title": "Ford v Ferrari",
