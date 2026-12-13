@@ -22577,9 +22577,103 @@
       "day": "2026-12-13",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-13T18:26:56.273635Z",
-      "status": "planned",
+      "status": "content_ready",
       "created_at": "2026-12-13T18:26:56.273635Z",
-      "image_attempts": 0
+      "image_attempts": 0,
+      "idea": "A high-speed study of engineering ambition, rendered as a sculptural clash of track curves, blueprints, and metallic light.",
+      "prompt": "Create original abstract cinematic art inspired by a biographical motorsport drama: sweeping racetrack curves meet layered blueprint-like geometry and polished metal forms, with contrasting warm and cool light suggesting engineering ambition and competition. No cars with recognizable designs, no people, no logos, no text, no violence. Keep all focal elements within the upper 65% and central 80% of the frame, leaving the lower area calm and uncluttered for an Arabic information panel.",
+      "title": "Ford v Ferrari",
+      "caption": "تصميم أُعد بمساعدة الذكاء الاصطناعي.\n\nدراما رياضية سيرة ذاتية عن فريق من المهندسين والمصممين بقيادة كارول شيلبي والسائق كين مايلز، يعمل على بناء سيارة لمنافسة فيراري في سباق لومان عام 1966.\n\n#أفلام #سينما #ترشيحات #ماذا_تشاهد #TK_Servers\n\nشاهدها على سيرفراتنا بجودة عالية وبدون تقطيع ⚡🏆",
+      "hashtags": [
+        "#أفلام",
+        "#سينما",
+        "#ترشيحات",
+        "#ماذا_تشاهد",
+        "#TK_Servers"
+      ],
+      "description": "دراما رياضية سيرة ذاتية عن فريق من المهندسين والمصممين بقيادة كارول شيلبي والسائق كين مايلز، يعمل على بناء سيارة لمنافسة فيراري في سباق لومان عام 1966.",
+      "subject_id": "wikipedia-en:57675000",
+      "subject_title": "Ford v Ferrari",
+      "summary": "دراما رياضية سيرة ذاتية عن فريق من المهندسين والمصممين بقيادة كارول شيلبي والسائق كين مايلز، يعمل على بناء سيارة لمنافسة فيراري في سباق لومان عام 1966.",
+      "source_url": "https://en.wikipedia.org/wiki/Ford_v_Ferrari",
+      "cinema_details": {
+        "poster_url": "https://upload.wikimedia.org/wikipedia/en/a/a4/Ford_v._Ferrari_%282019_film_poster%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "facts": [
+          {
+            "label": "نوع العمل",
+            "value": "فيلم"
+          },
+          {
+            "label": "سنة الإصدار",
+            "value": "2019"
+          },
+          {
+            "label": "المدة",
+            "value": "152 دقيقة"
+          },
+          {
+            "label": "بلد الإنتاج",
+            "value": "الولايات المتحدة"
+          },
+          {
+            "label": "اللغة الأصلية",
+            "value": "الإنجليزية"
+          },
+          {
+            "label": "تقييم Common Sense",
+            "value": "4 / 5"
+          }
+        ],
+        "genres": [
+          "فلم سيرة ذاتية",
+          "فلم دراما",
+          "فلم حركة"
+        ],
+        "cast": [
+          {
+            "name": "مات ديمون",
+            "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MattDamon-byPhilipRomano2.jpg?width=300",
+            "source_url": "https://www.wikidata.org/wiki/Q175535"
+          },
+          {
+            "name": "كريستيان بيل",
+            "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Christian%20Bale-7837.jpg?width=300",
+            "source_url": "https://www.wikidata.org/wiki/Q45772"
+          },
+          {
+            "name": "جون بيرنثال",
+            "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/JonBernthal-byPhilipRomano2.jpg?width=300",
+            "source_url": "https://www.wikidata.org/wiki/Q362616"
+          },
+          {
+            "name": "كاترينا بالف",
+            "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Caitriona%20Balfe%20at%20the%202024%20Toronto%20International%20Film%20Festival%20%28crop%29.jpg?width=300",
+            "source_url": "https://www.wikidata.org/wiki/Q2933352"
+          }
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q55081822",
+        "tvmaze_url": null
+      },
+      "subject_wikidata": "Q55081822",
+      "subject_imdb": "tt1950186",
+      "subject_elcinema": null,
+      "cinema_review": {
+        "wikipedia_title": "Ford v Ferrari",
+        "review_url": "https://www.commonsensemedia.org/movie-reviews/ford-v-ferrari",
+        "critic_rating": 4.0,
+        "rating_scale": 5,
+        "sex_nudity": "brief_romance_only",
+        "reviewed_at": "2026-10-28",
+        "wikipedia_pageid": 57675000,
+        "wikidata_id": "Q55081822",
+        "imdb_id": "tt1950186",
+        "kind": "film",
+        "rating_source": "Common Sense Media",
+        "review_note": "Content guide reports mild affection, romance or verbal references; no explicit sexual scenes or nudity.",
+        "release_year": 2019
+      },
+      "watch_reason": "قد يناسب محبي دراما السير الذاتية والرياضة وأجواء سباقات السيارات.",
+      "post_kind": "cinema"
     }
   },
   "image_requests": {
