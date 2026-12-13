@@ -22577,7 +22577,7 @@
       "day": "2026-12-13",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-13T18:26:56.273635Z",
-      "status": "content_ready",
+      "status": "image_ready",
       "created_at": "2026-12-13T18:26:56.273635Z",
       "image_attempts": 1,
       "idea": "A high-speed study of engineering ambition, rendered as a sculptural clash of track curves, blueprints, and metallic light.",
@@ -22673,7 +22673,19 @@
         "release_year": 2019
       },
       "watch_reason": "قد يناسب محبي دراما السير الذاتية والرياضة وأجواء سباقات السيارات.",
-      "post_kind": "cinema"
+      "post_kind": "cinema",
+      "hero_file": "2026-12-13-e0be9694bb-art.jpg",
+      "image_file": "2026-12-13-e0be9694bb-1.jpg",
+      "image_sha256": "f16742fe95f93708aa3589e29f2c3b9274ac2c2343456c6d5275cfc3740435f5",
+      "image_dhash": "9496ac333b3b3af9",
+      "image_assets": [
+        {
+          "file": "2026-12-13-e0be9694bb-1.jpg",
+          "sha256": "f16742fe95f93708aa3589e29f2c3b9274ac2c2343456c6d5275cfc3740435f5"
+        }
+      ],
+      "football_template": null,
+      "cinema_template": "cinema-reference-reviewed-warning-v4"
     }
   },
   "image_requests": {
