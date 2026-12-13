@@ -22366,7 +22366,7 @@
       "day": "2026-12-12",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-12T15:00:00Z",
-      "status": "accepted",
+      "status": "sent",
       "created_at": "2026-12-12T11:30:46.556821Z",
       "image_attempts": 1,
       "idea": "An abstract cinematic composition linking two generations of love across a shifting map of the Arab world.",
@@ -22468,8 +22468,10 @@
       "video_url": "https://raw.githubusercontent.com/Hero9994/tiktok-daily/43c6572bb7c0f83187cb87d110dca7c167c5cc7d/videos/2026-12-12-284d8b5e51.mp4",
       "attempted_at": "2026-12-12T11:29:13.838264Z",
       "post_id": "6b1d30836424bceeb212a273",
-      "buffer_status": "scheduled",
-      "last_checked_at": "2026-12-12T11:31:15.423600Z"
+      "buffer_status": "sent",
+      "last_checked_at": "2026-12-13T02:35:37.958657Z",
+      "sent_at": "2026-12-12T15:01:43.041Z",
+      "external_link": "https://tiktok.com/@tk.player7/video/7718432720082193703"
     }
   },
   "image_requests": {
