@@ -22579,7 +22579,7 @@
       "day": "2026-12-13",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-13T18:26:56.273635Z",
-      "status": "accepted",
+      "status": "sent",
       "created_at": "2026-12-13T18:26:56.273635Z",
       "image_attempts": 1,
       "idea": "A high-speed study of engineering ambition, rendered as a sculptural clash of track curves, blueprints, and metallic light.",
@@ -22700,8 +22700,10 @@
       "video_url": "https://raw.githubusercontent.com/Hero9994/tiktok-daily/ed7e1b99747533a99c5746aa3dd3bba1f210adf5/videos/2026-12-13-e0be9694bb.mp4",
       "attempted_at": "2026-12-13T18:25:21.804519Z",
       "post_id": "6b1ee38b576400542893d2cc",
-      "buffer_status": "sending",
-      "last_checked_at": "2026-12-13T18:27:33.716028Z"
+      "buffer_status": "sent",
+      "last_checked_at": "2026-12-14T02:21:43.255550Z",
+      "sent_at": "2026-12-13T18:29:06.027Z",
+      "external_link": "https://tiktok.com/@tk.player7/video/7718857034342337831"
     }
   },
   "image_requests": {
