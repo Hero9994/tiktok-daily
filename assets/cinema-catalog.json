@@ -3000,6 +3000,38 @@
       },
       "reviewed_at": "2026-12-13",
       "automatic_review": true
+    },
+    {
+      "name": "Freaky Friday (2018)",
+      "imdb_id": "tt7631348",
+      "kind": "film",
+      "review_url": "https://www.commonsensemedia.org/movie-reviews/freaky-friday-2018",
+      "rating_source": "Common Sense Media",
+      "critic_rating": 4.0,
+      "rating_scale": 5,
+      "sex_nudity": "brief_romance_only",
+      "sexual_focus": false,
+      "review_note": "Automatic admission from the full editorial sexual-content guide; not a guarantee about every scene.",
+      "content_evidence": {
+        "source_url": "https://www.commonsensemedia.org/movie-reviews/freaky-friday-2018",
+        "text": "Two teens have crushes on each other and sing a song about biology, with lyrics referencing pheromones and hormones. A mom shows affection to her fiancé with hugs, hand-holding, and a kiss at their wedding.",
+        "level": 1,
+        "sha256": "635996dcd91e091d77793a81e390c6e670e94fe525974868d3379e194ad1943b"
+      },
+      "wikipedia_title": "Freaky Friday (2018 film)",
+      "wikipedia_pageid": 56998074,
+      "wikidata_id": "Q54214396",
+      "wiki_language": "en",
+      "release_year": 2018,
+      "language": "en",
+      "production_country": null,
+      "poster_url": "https://upload.wikimedia.org/wikipedia/en/e/e3/Freaky_Friday_%282018_film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "identity_evidence": {
+        "source_url": "https://en.wikipedia.org/wiki/Freaky_Friday_(2018_film)",
+        "wikidata_url": "https://www.wikidata.org/wiki/Special:EntityData/Q54214396.json"
+      },
+      "reviewed_at": "2026-12-15",
+      "automatic_review": true
     }
   ]
 }
