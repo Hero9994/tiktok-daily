@@ -22709,9 +22709,101 @@
       "day": "2026-12-16",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-16T15:00:00Z",
-      "status": "planned",
+      "status": "content_ready",
       "created_at": "2026-12-16T12:52:46.888024Z",
-      "image_attempts": 0
+      "image_attempts": 0,
+      "idea": "An intimate visual metaphor for resilience in a drama: a small ember of hope glowing within a vast, muted landscape.",
+      "prompt": "Create original abstract cinematic art inspired by a human drama about resilience and hope. Show a delicate warm ember-like glow emerging from layered, muted blue-gray shapes, with subtle rays of light suggesting perseverance. Restrained, thoughtful palette, elegant filmic lighting, atmospheric composition. No people, faces, medical symbols, logos, text, or recognizable copyrighted imagery. Keep all focal elements within the upper 65% and central 80%, leaving the lower area visually quiet for an Arabic information panel.",
+      "title": "أسماء",
+      "caption": "تنبيه: قد يتضمن العمل مشاهد غير مناسبة\n\nتصميم أُعد بمساعدة الذكاء الاصطناعي.\n\nفيلم درامي مصري عن امرأة مصابة بفيروس نقص المناعة تسعى للعلاج، وتحاول بث الأمل في قلوب المصابين.\n\n#أفلام #سينما #ترشيحات #ماذا_تشاهد #مسلسلات\n\nشاهدها على سيرفراتنا بجودة عالية وبدون تقطيع ⚡🏆",
+      "hashtags": [
+        "#أفلام",
+        "#سينما",
+        "#ترشيحات",
+        "#ماذا_تشاهد",
+        "#مسلسلات"
+      ],
+      "description": "فيلم درامي مصري عن امرأة مصابة بفيروس نقص المناعة تسعى للعلاج، وتحاول بث الأمل في قلوب المصابين.",
+      "subject_id": "wikipedia-ar:1186536",
+      "subject_title": "أسماء (فلم)",
+      "summary": "فيلم درامي مصري عن امرأة مصابة بفيروس نقص المناعة تسعى للعلاج، وتحاول بث الأمل في قلوب المصابين.",
+      "source_url": "https://ar.wikipedia.org/wiki/%D8%A3%D8%B3%D9%85%D8%A7%D8%A1_(%D9%81%D9%84%D9%85)",
+      "cinema_details": {
+        "poster_url": "https://upload.wikimedia.org/wikipedia/ar/e/e5/Assma.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "facts": [
+          {
+            "label": "نوع العمل",
+            "value": "فيلم"
+          },
+          {
+            "label": "سنة الإصدار",
+            "value": "2011"
+          },
+          {
+            "label": "المدة",
+            "value": "96 دقيقة"
+          },
+          {
+            "label": "بلد الإنتاج",
+            "value": "مصر"
+          },
+          {
+            "label": "اللغة الأصلية",
+            "value": "العربية"
+          },
+          {
+            "label": "تقييم السينما.كوم",
+            "value": "8.1 / 10"
+          }
+        ],
+        "genres": [
+          "فلم دراما"
+        ],
+        "cast": [
+          {
+            "name": "هند صبري",
+            "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Couv-Tunivisions%20Juin%202011.jpg?width=300",
+            "source_url": "https://www.wikidata.org/wiki/Q432780"
+          },
+          {
+            "name": "ماجد الكدواني",
+            "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maged%20El%20Kedwany.jpg?width=300",
+            "source_url": "https://www.wikidata.org/wiki/Q5290057"
+          }
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q4807393",
+        "tvmaze_url": null
+      },
+      "subject_wikidata": "Q4807393",
+      "subject_imdb": "tt1826603",
+      "subject_elcinema": "1849452",
+      "cinema_review": {
+        "wikipedia_title": "أسماء (فلم)",
+        "wikipedia_pageid": 1186536,
+        "wikidata_id": "Q4807393",
+        "imdb_id": "tt1826603",
+        "wiki_language": "ar",
+        "release_year": 2011,
+        "kind": "film",
+        "language": "ar",
+        "elcinema_id": "1849452",
+        "review_url": "https://elcinema.com/work/1849452/",
+        "critic_rating": 8.1,
+        "rating_votes_lower_bound": 278,
+        "poster_url": "https://media0106.elcinema.com/uploads/_320x_20eeba3d2e670dd35fddc2d776a4c1acc0ad63e9682bf2ea03035ac600e80508.jpg",
+        "production_country": "EG",
+        "rating_source": "ElCinema",
+        "rating_scale": 10,
+        "sexual_focus": false,
+        "sex_nudity": "occasional_mature",
+        "reviewed_at": "2026-10-28",
+        "warning_required": true,
+        "content_review_basis": "synopsis_and_genre",
+        "review_note": "Arabic synopsis and work genre reviewed; narrative is not principally erotic. Adult scenes may occur; not a scene-by-scene audit.",
+        "source_identity_check": "Arabic title, release year and work kind matched to the source page"
+      },
+      "watch_reason": "قد يناسب محبي الدراما الإنسانية عن الصمود والأمل.",
+      "post_kind": "cinema"
     }
   },
   "image_requests": {
