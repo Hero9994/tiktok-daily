@@ -22709,7 +22709,7 @@
       "day": "2026-12-16",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-16T15:00:00Z",
-      "status": "accepted",
+      "status": "sent",
       "created_at": "2026-12-16T12:52:46.888024Z",
       "image_attempts": 1,
       "idea": "An intimate visual metaphor for resilience in a drama: a small ember of hope glowing within a vast, muted landscape.",
@@ -22828,8 +22828,10 @@
       "video_url": "https://raw.githubusercontent.com/Hero9994/tiktok-daily/84e299c859fdddb7c580759a2192b6abe4a343ca/videos/2026-12-16-b630ca362f.mp4",
       "attempted_at": "2026-12-16T12:51:12.912685Z",
       "post_id": "6b2289baef06ad34b806adda",
-      "buffer_status": "scheduled",
-      "last_checked_at": "2026-12-16T12:53:15.112356Z"
+      "buffer_status": "sent",
+      "last_checked_at": "2026-12-16T20:10:33.835997Z",
+      "sent_at": "2026-12-16T15:02:22.546Z",
+      "external_link": "https://tiktok.com/@tk.player7/video/7719917221010623783"
     }
   },
   "image_requests": {
