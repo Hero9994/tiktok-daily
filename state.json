@@ -22709,7 +22709,7 @@
       "day": "2026-12-16",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-16T15:00:00Z",
-      "status": "content_ready",
+      "status": "image_ready",
       "created_at": "2026-12-16T12:52:46.888024Z",
       "image_attempts": 1,
       "idea": "An intimate visual metaphor for resilience in a drama: a small ember of hope glowing within a vast, muted landscape.",
@@ -22803,7 +22803,19 @@
         "source_identity_check": "Arabic title, release year and work kind matched to the source page"
       },
       "watch_reason": "قد يناسب محبي الدراما الإنسانية عن الصمود والأمل.",
-      "post_kind": "cinema"
+      "post_kind": "cinema",
+      "hero_file": "2026-12-16-b630ca362f-art.jpg",
+      "image_file": "2026-12-16-b630ca362f-1.jpg",
+      "image_sha256": "b7cac4834a8c07cf28b1aea4a0c95dd79ed9e0c69828bc61195b67f1689e7c18",
+      "image_dhash": "2cae82381d1979c6",
+      "image_assets": [
+        {
+          "file": "2026-12-16-b630ca362f-1.jpg",
+          "sha256": "b7cac4834a8c07cf28b1aea4a0c95dd79ed9e0c69828bc61195b67f1689e7c18"
+        }
+      ],
+      "football_template": null,
+      "cinema_template": "cinema-reference-reviewed-warning-v4"
     }
   },
   "image_requests": {
