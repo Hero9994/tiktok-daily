@@ -23023,7 +23023,7 @@
       "day": "2026-12-17",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-17T16:55:53.602554Z",
-      "status": "image_ready",
+      "status": "submitting",
       "created_at": "2026-12-17T16:55:53.602554Z",
       "image_attempts": 1,
       "idea": "A quiet space-Western landscape where a lone beacon glows beneath distant orbital rings.",
@@ -23143,7 +23143,8 @@
       "video_fingerprint": "8c3da3767e19a9df499d5b533d0785fe9cb1462d1851cb75ff93cd27d5dbd1db",
       "music_file": "assets/audio/cinema.m4a",
       "music_sha256": "683b8a564f9bfd66da503ca0a0c63a8d096e2eba004bbf2aec4a9e164b2b86cd",
-      "video_url": "https://raw.githubusercontent.com/Hero9994/tiktok-daily/bf2eb55d2d84cba720796c0285e2d3d3d2f7c148/videos/2026-12-17-89adecd7e3.mp4"
+      "video_url": "https://raw.githubusercontent.com/Hero9994/tiktok-daily/bf2eb55d2d84cba720796c0285e2d3d3d2f7c148/videos/2026-12-17-89adecd7e3.mp4",
+      "attempted_at": "2026-12-17T16:54:25.046259Z"
     }
   },
   "image_requests": {
