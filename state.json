@@ -22923,7 +22923,7 @@
       "day": "2026-12-17",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-17T16:55:10.514298Z",
-      "status": "accepted",
+      "status": "sent",
       "created_at": "2026-12-17T16:55:10.514298Z",
       "image_attempts": 1,
       "idea": "Official tomorrow football fixtures 2026-12-18",
@@ -23016,8 +23016,10 @@
       "video_url": "https://raw.githubusercontent.com/Hero9994/tiktok-daily/e85c8493688a75d87249f12e640511097987a25a/videos/2026-12-17-3153deb38d.mp4",
       "attempted_at": "2026-12-17T16:53:38.072166Z",
       "post_id": "6b24140c6bf7ea72c2397050",
-      "buffer_status": "sending",
-      "last_checked_at": "2026-12-17T16:55:52.065273Z"
+      "buffer_status": "sent",
+      "last_checked_at": "2026-12-17T17:21:33.382436Z",
+      "sent_at": "2026-12-17T16:57:23.153Z",
+      "external_link": "https://tiktok.com/@tk.player7/video/7720317751176219937"
     },
     "6ace9df3778b240e2ffd7494:2026-12-17:cinema": {
       "day": "2026-12-17",
