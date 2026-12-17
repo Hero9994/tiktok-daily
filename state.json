@@ -23023,9 +23023,105 @@
       "day": "2026-12-17",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-17T16:55:53.602554Z",
-      "status": "planned",
+      "status": "content_ready",
       "created_at": "2026-12-17T16:55:53.602554Z",
-      "image_attempts": 0
+      "image_attempts": 0,
+      "idea": "A quiet space-Western landscape where a lone beacon glows beneath distant orbital rings.",
+      "prompt": "Create original abstract cinematic art inspired by the space-Western genre: a vast rust-colored desert under a deep twilight sky, distant orbital rings, and a small luminous beacon among angular metallic forms. Evocative and atmospheric, with no people, characters, logos, recognizable franchise imagery, violence, or text. Keep all focal elements within the upper 65% and central 80% of the composition, leaving the lower area calm and uncluttered for an Arabic information panel.",
+      "title": "The Mandalorian",
+      "caption": "تصميم أُعد بمساعدة الذكاء الاصطناعي.\n\nمسلسل ويسترن فضائي يتبع صائد جوائز وحيدًا يحمي طفلًا حساسًا للقوة من فلول الإمبراطورية.\n\n#مسلسلات #سينما #ترشيحات #ماذا_تشاهد #أفلام\n\nشاهدها على سيرفراتنا بجودة عالية وبدون تقطيع ⚡🏆",
+      "hashtags": [
+        "#مسلسلات",
+        "#سينما",
+        "#ترشيحات",
+        "#ماذا_تشاهد",
+        "#أفلام"
+      ],
+      "description": "مسلسل ويسترن فضائي يتبع صائد جوائز وحيدًا يحمي طفلًا حساسًا للقوة من فلول الإمبراطورية.",
+      "subject_id": "wikipedia-en:58049692",
+      "subject_title": "The Mandalorian",
+      "summary": "مسلسل ويسترن فضائي يتبع صائد جوائز وحيدًا يحمي طفلًا حساسًا للقوة من فلول الإمبراطورية.",
+      "source_url": "https://en.wikipedia.org/wiki/The_Mandalorian",
+      "cinema_details": {
+        "poster_url": "https://static.tvmaze.com/uploads/images/original_untouched/501/1253498.jpg",
+        "facts": [
+          {
+            "label": "نوع العمل",
+            "value": "مسلسل"
+          },
+          {
+            "label": "تقييم TVmaze",
+            "value": "8.5 / 10"
+          },
+          {
+            "label": "المواسم",
+            "value": "3"
+          },
+          {
+            "label": "الحلقات",
+            "value": "24"
+          },
+          {
+            "label": "المدة",
+            "value": "42.5 دقيقة"
+          },
+          {
+            "label": "بلد الإنتاج",
+            "value": "الولايات المتحدة"
+          },
+          {
+            "label": "سنة الإصدار",
+            "value": "2019"
+          },
+          {
+            "label": "تقييم Common Sense",
+            "value": "4 / 5"
+          }
+        ],
+        "genres": [
+          "science fiction television series",
+          "فضاء غربي",
+          "مسلسل مغامرات"
+        ],
+        "cast": [
+          {
+            "name": "Pedro Pascal",
+            "image_url": "https://static.tvmaze.com/uploads/images/original_untouched/450/1127373.jpg",
+            "source_url": "https://www.tvmaze.com/people/1123/pedro-pascal"
+          },
+          {
+            "name": "Katee Sackhoff",
+            "image_url": "https://static.tvmaze.com/uploads/images/original_untouched/450/1127372.jpg",
+            "source_url": "https://www.tvmaze.com/people/23922/katee-sackhoff"
+          }
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q56876444",
+        "tvmaze_url": "https://www.tvmaze.com/shows/38963/the-mandalorian"
+      },
+      "subject_wikidata": "Q56876444",
+      "subject_imdb": "tt8111088",
+      "subject_elcinema": null,
+      "cinema_review": {
+        "wikipedia_title": "The Mandalorian",
+        "wiki_language": "en",
+        "review_url": "https://www.commonsensemedia.org/tv-reviews/the-mandalorian",
+        "critic_rating": 4.0,
+        "rating_scale": 5,
+        "sex_nudity": "brief_romance_only",
+        "sexual_focus": false,
+        "reviewed_at": "2026-10-28",
+        "wikipedia_pageid": 58049692,
+        "wikidata_id": "Q56876444",
+        "imdb_id": "tt8111088",
+        "kind": "series",
+        "language": "en",
+        "rating_source": "Common Sense Media",
+        "review_note": "Review reports potentially unsuitable references, intimacy, nudity or adult themes; these do not define the work. Red viewer warning is required.",
+        "release_year": 2019,
+        "warning_required": true
+      },
+      "watch_reason": "قد يناسب محبي الويسترن والخيال العلمي ومغامرات الفضاء.",
+      "post_kind": "cinema"
     }
   },
   "image_requests": {
