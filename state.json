@@ -23018,6 +23018,14 @@
       "post_id": "6b24140c6bf7ea72c2397050",
       "buffer_status": "sending",
       "last_checked_at": "2026-12-17T16:55:52.065273Z"
+    },
+    "6ace9df3778b240e2ffd7494:2026-12-17:cinema": {
+      "day": "2026-12-17",
+      "channel": "6ace9df3778b240e2ffd7494",
+      "due_at": "2026-12-17T16:55:53.602554Z",
+      "status": "planned",
+      "created_at": "2026-12-17T16:55:53.602554Z",
+      "image_attempts": 0
     }
   },
   "image_requests": {
