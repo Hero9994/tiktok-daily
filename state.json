@@ -23023,7 +23023,7 @@
       "day": "2026-12-17",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-17T16:55:53.602554Z",
-      "status": "content_ready",
+      "status": "image_ready",
       "created_at": "2026-12-17T16:55:53.602554Z",
       "image_attempts": 1,
       "idea": "A quiet space-Western landscape where a lone beacon glows beneath distant orbital rings.",
@@ -23121,7 +23121,19 @@
         "warning_required": true
       },
       "watch_reason": "قد يناسب محبي الويسترن والخيال العلمي ومغامرات الفضاء.",
-      "post_kind": "cinema"
+      "post_kind": "cinema",
+      "hero_file": "2026-12-17-89adecd7e3-art.jpg",
+      "image_file": "2026-12-17-89adecd7e3-1.jpg",
+      "image_sha256": "e5b9495ce6fd26f6f0f6c09f43f3f19ff0f6b78dfe80d4974f0ec892f9dac598",
+      "image_dhash": "6cbc8678323638f8",
+      "image_assets": [
+        {
+          "file": "2026-12-17-89adecd7e3-1.jpg",
+          "sha256": "e5b9495ce6fd26f6f0f6c09f43f3f19ff0f6b78dfe80d4974f0ec892f9dac598"
+        }
+      ],
+      "football_template": null,
+      "cinema_template": "cinema-reference-reviewed-warning-v4"
     }
   },
   "image_requests": {
