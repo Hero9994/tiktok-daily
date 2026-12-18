@@ -23366,7 +23366,7 @@
       "day": "2026-12-18",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-18T15:00:00Z",
-      "status": "accepted",
+      "status": "sent",
       "created_at": "2026-12-18T14:23:27.953745Z",
       "image_attempts": 1,
       "idea": "An atmospheric abstract study of Egyptian supernatural horror, where ancient symbols dissolve into mist around a solitary desert arch.",
@@ -23498,8 +23498,10 @@
       "video_url": "https://raw.githubusercontent.com/Hero9994/tiktok-daily/461aa7fd8aeed475ecf9fa935829653f787b1e56/videos/2026-12-18-316eb2e34c.mp4",
       "attempted_at": "2026-12-18T14:22:02.011890Z",
       "post_id": "6b25420526f52de070caab64",
-      "buffer_status": "scheduled",
-      "last_checked_at": "2026-12-18T14:24:05.585207Z"
+      "buffer_status": "sent",
+      "last_checked_at": "2026-12-18T16:38:04.865764Z",
+      "sent_at": "2026-12-18T15:02:01.633Z",
+      "external_link": "https://tiktok.com/@tk.player7/video/7720659037901163815"
     }
   },
   "image_requests": {
