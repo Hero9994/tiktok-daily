@@ -23157,7 +23157,7 @@
       "day": "2026-12-18",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-18T14:22:30.655260Z",
-      "status": "image_ready",
+      "status": "submitting",
       "created_at": "2026-12-18T14:22:30.655260Z",
       "image_attempts": 1,
       "idea": "Official tomorrow football fixtures 2026-12-19",
@@ -23354,7 +23354,8 @@
       "video_fingerprint": "d1cdfa9dbd846100d7419967661b44e1006eab6440ec4967d9433d65330be8b5",
       "music_file": "assets/audio/sports.m4a",
       "music_sha256": "2561bbcf312c40c690af495afe919a57cbd812ea2afd71ad9dcccbeba5543bfb",
-      "video_url": "https://raw.githubusercontent.com/Hero9994/tiktok-daily/60147b9614b5e4a5b9daa9d99f060b6514d64d6b/videos/2026-12-18-5b463a66db.mp4"
+      "video_url": "https://raw.githubusercontent.com/Hero9994/tiktok-daily/60147b9614b5e4a5b9daa9d99f060b6514d64d6b/videos/2026-12-18-5b463a66db.mp4",
+      "attempted_at": "2026-12-18T14:21:12.017153Z"
     }
   },
   "image_requests": {
