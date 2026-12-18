@@ -23364,9 +23364,114 @@
       "day": "2026-12-18",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-18T15:00:00Z",
-      "status": "planned",
+      "status": "content_ready",
       "created_at": "2026-12-18T14:23:27.953745Z",
-      "image_attempts": 0
+      "image_attempts": 0,
+      "idea": "An atmospheric abstract study of Egyptian supernatural horror, where ancient symbols dissolve into mist around a solitary desert arch.",
+      "prompt": "Create original abstract cinematic art inspired by Egyptian supernatural horror: a weathered stone arch, subtle geometric patterns, and soft bands of spectral mist in deep indigo, muted sand, and tarnished gold. Eerie but nonviolent, atmospheric and elegant, with no people, text, logos, recognizable characters, or poster imitation. Keep all focal elements within the upper 65% and central 80% of the canvas, leaving the bottom area visually calm for an Arabic information panel.",
+      "title": "ما وراء الطبيعة",
+      "caption": "تنبيه: قد يتضمن العمل مشاهد غير مناسبة\n\nتصميم أُعد بمساعدة الذكاء الاصطناعي.\n\nدراما رعب خارق للطبيعة مصرية، مقتبسة من سلسلة أحمد خالد توفيق «ما وراء الطبيعة».\n\n#مسلسلات #سينما #ترشيحات #أفلام #ماذا_تشاهد\n\nشاهدها على سيرفراتنا بجودة عالية وبدون تقطيع ⚡🏆",
+      "hashtags": [
+        "#مسلسلات",
+        "#سينما",
+        "#ترشيحات",
+        "#أفلام",
+        "#ماذا_تشاهد"
+      ],
+      "description": "دراما رعب خارق للطبيعة مصرية، مقتبسة من سلسلة أحمد خالد توفيق «ما وراء الطبيعة».",
+      "subject_id": "wikipedia-en:65791593",
+      "subject_title": "Paranormal (TV series)",
+      "summary": "دراما رعب خارق للطبيعة مصرية، مقتبسة من سلسلة أحمد خالد توفيق «ما وراء الطبيعة».",
+      "source_url": "https://en.wikipedia.org/wiki/Paranormal_(TV_series)",
+      "cinema_details": {
+        "poster_url": "https://static.tvmaze.com/uploads/images/original_untouched/279/698684.jpg",
+        "facts": [
+          {
+            "label": "نوع العمل",
+            "value": "مسلسل"
+          },
+          {
+            "label": "تقييم TVmaze",
+            "value": "6.3 / 10"
+          },
+          {
+            "label": "الحلقات",
+            "value": "6"
+          },
+          {
+            "label": "بلد الإنتاج",
+            "value": "مصر"
+          },
+          {
+            "label": "اللغة الأصلية",
+            "value": "العربية"
+          },
+          {
+            "label": "سنة الإصدار",
+            "value": "2020"
+          },
+          {
+            "label": "تقييم IMDb",
+            "value": "7.9 / 10"
+          }
+        ],
+        "genres": [
+          "مسلسل غموض",
+          "مسلسل إثارة",
+          "رعب نفسي"
+        ],
+        "cast": [
+          {
+            "name": "Ahmed Amin",
+            "image_url": "https://static.tvmaze.com/uploads/images/original_untouched/217/544753.jpg",
+            "source_url": "https://www.tvmaze.com/people/249791/ahmed-amin"
+          },
+          {
+            "name": "Razane Jammal",
+            "image_url": "https://static.tvmaze.com/uploads/images/original_untouched/192/480628.jpg",
+            "source_url": "https://www.tvmaze.com/people/145792/razane-jammal"
+          },
+          {
+            "name": "Samaa Ibrahem",
+            "image_url": "https://static.tvmaze.com/uploads/images/original_untouched/577/1444594.jpg",
+            "source_url": "https://www.tvmaze.com/people/291601/samaa-ibrahem"
+          },
+          {
+            "name": "Aya Samaha",
+            "image_url": "https://static.tvmaze.com/uploads/images/original_untouched/453/1134047.jpg",
+            "source_url": "https://www.tvmaze.com/people/291602/aya-samaha"
+          }
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q99658491",
+        "tvmaze_url": "https://www.tvmaze.com/shows/42333/paranormal"
+      },
+      "subject_wikidata": "Q99658491",
+      "subject_imdb": "tt12411074",
+      "subject_elcinema": null,
+      "cinema_review": {
+        "wikipedia_title": "Paranormal (TV series)",
+        "wiki_language": "en",
+        "review_url": "https://www.netflix.com/title/80214886",
+        "critic_rating": 7.9,
+        "rating_scale": 10,
+        "sex_nudity": "occasional_mature",
+        "sexual_focus": false,
+        "reviewed_at": "2026-10-28",
+        "wikipedia_pageid": 65791593,
+        "wikidata_id": "Q99658491",
+        "imdb_id": "tt12411074",
+        "kind": "series",
+        "language": "ar",
+        "rating_source": "IMDb",
+        "review_note": "Distributor synopsis and maturity classification reviewed; family/crime/horror narrative, not an erotic series. This is not a scene-by-scene audit.",
+        "release_year": 2020,
+        "warning_required": true,
+        "rating_votes_lower_bound": 75000,
+        "rating_url": "https://www.imdb.com/title/tt12411074/",
+        "production_country": "EG"
+      },
+      "watch_reason": "قد تناسب محبي دراما الرعب والأعمال ذات الأجواء الخارقة للطبيعة.",
+      "post_kind": "cinema"
     }
   },
   "image_requests": {
