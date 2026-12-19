@@ -23641,7 +23641,7 @@
       "day": "2026-12-19",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-19T15:00:00Z",
-      "status": "content_ready",
+      "status": "image_ready",
       "created_at": "2026-12-19T14:38:16.859055Z",
       "image_attempts": 1,
       "idea": "A kinetic abstract vision of a multiverse converging through luminous comic-book-inspired geometry.",
@@ -23716,7 +23716,19 @@
         "release_year": 2018
       },
       "watch_reason": "قد يعجب محبي أفلام الأبطال الخارقين والقصص التي تدور عبر عوالم موازية.",
-      "post_kind": "cinema"
+      "post_kind": "cinema",
+      "hero_file": "2026-12-19-a18267e583-art.jpg",
+      "image_file": "2026-12-19-a18267e583-1.jpg",
+      "image_sha256": "51e20e03a106154187c3a8486c18c9f2ceabe92dc126ce60908d3f3ab04a0b89",
+      "image_dhash": "c08080383f3333f8",
+      "image_assets": [
+        {
+          "file": "2026-12-19-a18267e583-1.jpg",
+          "sha256": "51e20e03a106154187c3a8486c18c9f2ceabe92dc126ce60908d3f3ab04a0b89"
+        }
+      ],
+      "football_template": null,
+      "cinema_template": "cinema-reference-reviewed-warning-v4"
     }
   },
   "image_requests": {
