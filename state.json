@@ -23641,9 +23641,82 @@
       "day": "2026-12-19",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-19T15:00:00Z",
-      "status": "planned",
+      "status": "content_ready",
       "created_at": "2026-12-19T14:38:16.859055Z",
-      "image_attempts": 0
+      "image_attempts": 0,
+      "idea": "A kinetic abstract vision of a multiverse converging through luminous comic-book-inspired geometry.",
+      "prompt": "Create original abstract cinematic art inspired by animated superhero adventures and parallel universes: several luminous, angular dimensional portals converge around a small glowing point, with vivid halftone textures, energetic color gradients, and layered graphic shapes. No people, characters, logos, recognizable copyrighted imagery, violence, or text. Keep all focal elements within the upper 65% and central 80% of the composition, leaving the lower area uncluttered for an Arabic information panel.",
+      "title": "Spider-Man: Into the Spider-Verse",
+      "caption": "تصميم أُعد بمساعدة الذكاء الاصطناعي.\n\nيتحوّل مايلز موراليس إلى سبايدرمان جديد، ويتعاون مع أشخاص آخرين من عوالم موازية لإنقاذ عالمه من كينغبين.\n\n#أفلام #سينما #ترشيحات #ماذا_تشاهد #مسلسلات\n\nشاهدها على سيرفراتنا بجودة عالية وبدون تقطيع ⚡🏆",
+      "hashtags": [
+        "#أفلام",
+        "#سينما",
+        "#ترشيحات",
+        "#ماذا_تشاهد",
+        "#مسلسلات"
+      ],
+      "description": "يتحوّل مايلز موراليس إلى سبايدرمان جديد، ويتعاون مع أشخاص آخرين من عوالم موازية لإنقاذ عالمه من كينغبين.",
+      "subject_id": "wikipedia-en:47069739",
+      "subject_title": "Spider-Man: Into the Spider-Verse",
+      "summary": "يتحوّل مايلز موراليس إلى سبايدرمان جديد، ويتعاون مع أشخاص آخرين من عوالم موازية لإنقاذ عالمه من كينغبين.",
+      "source_url": "https://en.wikipedia.org/wiki/Spider-Man%3A_Into_the_Spider-Verse",
+      "cinema_details": {
+        "poster_url": "https://upload.wikimedia.org/wikipedia/en/f/fa/Spider-Man_Into_the_Spider-Verse_poster.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "facts": [
+          {
+            "label": "نوع العمل",
+            "value": "فيلم"
+          },
+          {
+            "label": "سنة الإصدار",
+            "value": "2018"
+          },
+          {
+            "label": "المدة",
+            "value": "116 دقيقة"
+          },
+          {
+            "label": "بلد الإنتاج",
+            "value": "الولايات المتحدة"
+          },
+          {
+            "label": "اللغة الأصلية",
+            "value": "الإنجليزية"
+          },
+          {
+            "label": "تقييم Common Sense",
+            "value": "5 / 5"
+          }
+        ],
+        "genres": [
+          "فلم حركة",
+          "فلم مغامرة",
+          "فلم خيال علمي"
+        ],
+        "cast": [],
+        "source_url": "https://www.wikidata.org/wiki/Q29588607",
+        "tvmaze_url": null
+      },
+      "subject_wikidata": "Q29588607",
+      "subject_imdb": "tt4633694",
+      "subject_elcinema": null,
+      "cinema_review": {
+        "wikipedia_title": "Spider-Man: Into the Spider-Verse",
+        "review_url": "https://www.commonsensemedia.org/movie-reviews/spider-man-into-the-spider-verse",
+        "critic_rating": 5.0,
+        "rating_scale": 5,
+        "sex_nudity": "brief_romance_only",
+        "reviewed_at": "2026-10-28",
+        "wikipedia_pageid": 47069739,
+        "wikidata_id": "Q29588607",
+        "imdb_id": "tt4633694",
+        "kind": "film",
+        "rating_source": "Common Sense Media",
+        "review_note": "Content guide reports mild affection, romance or verbal references; no explicit sexual scenes or nudity.",
+        "release_year": 2018
+      },
+      "watch_reason": "قد يعجب محبي أفلام الأبطال الخارقين والقصص التي تدور عبر عوالم موازية.",
+      "post_kind": "cinema"
     }
   },
   "image_requests": {
