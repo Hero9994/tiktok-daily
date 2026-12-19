@@ -23643,7 +23643,7 @@
       "due_at": "2026-12-19T15:00:00Z",
       "status": "content_ready",
       "created_at": "2026-12-19T14:38:16.859055Z",
-      "image_attempts": 0,
+      "image_attempts": 1,
       "idea": "A kinetic abstract vision of a multiverse converging through luminous comic-book-inspired geometry.",
       "prompt": "Create original abstract cinematic art inspired by animated superhero adventures and parallel universes: several luminous, angular dimensional portals converge around a small glowing point, with vivid halftone textures, energetic color gradients, and layered graphic shapes. No people, characters, logos, recognizable copyrighted imagery, violence, or text. Keep all focal elements within the upper 65% and central 80% of the composition, leaving the lower area uncluttered for an Arabic information panel.",
       "title": "Spider-Man: Into the Spider-Verse",
