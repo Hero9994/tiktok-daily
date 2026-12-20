@@ -23824,7 +23824,8 @@
       "video_sha256": "7df8cd8729cf26314882f168646b16587ba1cb055d97dfda1c51b2cde45ef3f3",
       "video_fingerprint": "aa6e918888ca43bd831e283309e6b73ff553dddf3a40f9ed825593c847cf9d5e",
       "music_file": "assets/audio/sports.m4a",
-      "music_sha256": "2561bbcf312c40c690af495afe919a57cbd812ea2afd71ad9dcccbeba5543bfb"
+      "music_sha256": "2561bbcf312c40c690af495afe919a57cbd812ea2afd71ad9dcccbeba5543bfb",
+      "video_url": "https://raw.githubusercontent.com/Hero9994/tiktok-daily/6430313f2d1e1329b7b8635864cf92302043984f/videos/2026-12-20-051c570f2f.mp4"
     }
   },
   "image_requests": {
