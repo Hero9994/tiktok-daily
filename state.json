@@ -23835,9 +23835,96 @@
       "day": "2026-12-20",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-20T15:00:00Z",
-      "status": "planned",
+      "status": "content_ready",
       "created_at": "2026-12-20T13:46:43.942993Z",
-      "image_attempts": 0
+      "image_attempts": 0,
+      "idea": "An original abstract cinematic illustration using warm Egyptian city colors and contrasting geometric patterns to evoke comedy and questions of religious identity.",
+      "prompt": "Create original abstract cinematic artwork inspired by an Egyptian comedy about religion in Egypt. Use warm urban color fields, playful geometric contrasts, and subtle symbolic patterns to suggest social questions without depicting any specific scene. No people, faces, actors, logos, text, violence, or recognizable copyrighted characters. Keep all focal elements within the upper 65% and central 80% of the canvas, leaving the lower portion calm and uncluttered for an Arabic information panel.",
+      "title": "لا مؤاخذة",
+      "caption": "تنبيه: قد يتضمن العمل مشاهد غير مناسبة\n\nتصميم أُعد بمساعدة الذكاء الاصطناعي.\n\nفيلم كوميدي مصري يرصد قضية الدين في مصر من خلال شخصية طفل مسيحي.\n\n#أفلام #سينما #ترشيحات #ماذا_تشاهد #مسلسلات\n\nشاهدها على سيرفراتنا بجودة عالية وبدون تقطيع ⚡🏆",
+      "hashtags": [
+        "#أفلام",
+        "#سينما",
+        "#ترشيحات",
+        "#ماذا_تشاهد",
+        "#مسلسلات"
+      ],
+      "description": "فيلم كوميدي مصري يرصد قضية الدين في مصر من خلال شخصية طفل مسيحي.",
+      "subject_id": "wikipedia-ar:1943835",
+      "subject_title": "لا مؤاخذة (فلم)",
+      "summary": "فيلم كوميدي مصري يرصد قضية الدين في مصر من خلال شخصية طفل مسيحي.",
+      "source_url": "https://ar.wikipedia.org/wiki/%D9%84%D8%A7_%D9%85%D8%A4%D8%A7%D8%AE%D8%B0%D8%A9_(%D9%81%D9%84%D9%85)",
+      "cinema_details": {
+        "poster_url": "https://upload.wikimedia.org/wikipedia/ar/7/74/La-mu%27akhza.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "facts": [
+          {
+            "label": "نوع العمل",
+            "value": "فيلم"
+          },
+          {
+            "label": "سنة الإصدار",
+            "value": "2014"
+          },
+          {
+            "label": "المدة",
+            "value": "99 دقيقة"
+          },
+          {
+            "label": "بلد الإنتاج",
+            "value": "مصر"
+          },
+          {
+            "label": "اللغة الأصلية",
+            "value": "العربية"
+          },
+          {
+            "label": "تقييم السينما.كوم",
+            "value": "7.2 / 10"
+          }
+        ],
+        "genres": [
+          "فلم كوميدي"
+        ],
+        "cast": [
+          {
+            "name": "أحمد حلمي",
+            "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ahmed%20Helmy%20in%20Sawiris%202018.jpg?width=300",
+            "source_url": "https://www.wikidata.org/wiki/Q591801"
+          }
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q16124830",
+        "tvmaze_url": null
+      },
+      "subject_wikidata": "Q16124830",
+      "subject_imdb": "tt3510372",
+      "subject_elcinema": "2018285",
+      "cinema_review": {
+        "wikipedia_title": "لا مؤاخذة (فلم)",
+        "wikipedia_pageid": 1943835,
+        "wikidata_id": "Q16124830",
+        "imdb_id": "tt3510372",
+        "wiki_language": "ar",
+        "release_year": 2014,
+        "kind": "film",
+        "language": "ar",
+        "elcinema_id": "2018285",
+        "review_url": "https://elcinema.com/work/2018285/",
+        "critic_rating": 7.2,
+        "rating_votes_lower_bound": 538,
+        "poster_url": "https://media0106.elcinema.com/uploads/_320x_6edd6db23bd59c9e61feb3bebd10e27efb21e9329463b9dab097a4299c025e71.jpg",
+        "production_country": "EG",
+        "rating_source": "ElCinema",
+        "rating_scale": 10,
+        "sexual_focus": false,
+        "sex_nudity": "occasional_mature",
+        "reviewed_at": "2026-10-28",
+        "warning_required": true,
+        "content_review_basis": "synopsis_and_genre",
+        "review_note": "Arabic synopsis and work genre reviewed; narrative is not principally erotic. Adult scenes may occur; not a scene-by-scene audit.",
+        "source_identity_check": "Arabic title, release year and work kind matched to the source page"
+      },
+      "watch_reason": "قد يناسب محبي الكوميديا المصرية التي تتناول قضايا الدين والمجتمع.",
+      "post_kind": "cinema"
     }
   },
   "image_requests": {
