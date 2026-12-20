@@ -23747,6 +23747,14 @@
       "last_checked_at": "2026-12-19T15:42:21.093725Z",
       "sent_at": "2026-12-19T15:02:24.303Z",
       "external_link": "https://tiktok.com/@tk.player7/video/7721030251794418977"
+    },
+    "6ace9df3778b240e2ffd7494:2026-12-20:football": {
+      "day": "2026-12-20",
+      "channel": "6ace9df3778b240e2ffd7494",
+      "due_at": "2026-12-20T13:46:01.368698Z",
+      "status": "planned",
+      "created_at": "2026-12-20T13:46:01.368698Z",
+      "image_attempts": 0
     }
   },
   "image_requests": {
