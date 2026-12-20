@@ -23835,7 +23835,7 @@
       "day": "2026-12-20",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-20T15:00:00Z",
-      "status": "content_ready",
+      "status": "image_ready",
       "created_at": "2026-12-20T13:46:43.942993Z",
       "image_attempts": 1,
       "idea": "An original abstract cinematic illustration using warm Egyptian city colors and contrasting geometric patterns to evoke comedy and questions of religious identity.",
@@ -23924,7 +23924,19 @@
         "source_identity_check": "Arabic title, release year and work kind matched to the source page"
       },
       "watch_reason": "قد يناسب محبي الكوميديا المصرية التي تتناول قضايا الدين والمجتمع.",
-      "post_kind": "cinema"
+      "post_kind": "cinema",
+      "hero_file": "2026-12-20-073fe39bc3-art.jpg",
+      "image_file": "2026-12-20-073fe39bc3-1.jpg",
+      "image_sha256": "b718b119eeb56ed4aa9a586c6ef2c3f0a550932ca12c61127098f9982f533a2e",
+      "image_dhash": "6c8ea06f7f3f7cc4",
+      "image_assets": [
+        {
+          "file": "2026-12-20-073fe39bc3-1.jpg",
+          "sha256": "b718b119eeb56ed4aa9a586c6ef2c3f0a550932ca12c61127098f9982f533a2e"
+        }
+      ],
+      "football_template": null,
+      "cinema_template": "cinema-reference-reviewed-warning-v4"
     }
   },
   "image_requests": {
