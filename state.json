@@ -23837,7 +23837,7 @@
       "due_at": "2026-12-20T15:00:00Z",
       "status": "content_ready",
       "created_at": "2026-12-20T13:46:43.942993Z",
-      "image_attempts": 0,
+      "image_attempts": 1,
       "idea": "An original abstract cinematic illustration using warm Egyptian city colors and contrasting geometric patterns to evoke comedy and questions of religious identity.",
       "prompt": "Create original abstract cinematic artwork inspired by an Egyptian comedy about religion in Egypt. Use warm urban color fields, playful geometric contrasts, and subtle symbolic patterns to suggest social questions without depicting any specific scene. No people, faces, actors, logos, text, violence, or recognizable copyrighted characters. Keep all focal elements within the upper 65% and central 80% of the canvas, leaving the lower portion calm and uncluttered for an Arabic information panel.",
       "title": "لا مؤاخذة",
