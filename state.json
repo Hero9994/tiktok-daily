@@ -23960,9 +23960,115 @@
       "day": "2026-12-21",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-21T19:26:29.102457Z",
-      "status": "planned",
+      "status": "content_ready",
       "created_at": "2026-12-21T19:26:29.102457Z",
-      "image_attempts": 0
+      "image_attempts": 0,
+      "idea": "An elegant country-estate silhouette balanced against playful, noir-inspired geometric shapes, capturing the series’ blend of crime drama and black comedy.",
+      "prompt": "Create original abstract cinematic artwork inspired by a black comedy crime drama: a refined country-estate silhouette, angular shadows, and subtly playful geometric patterns in a restrained palette of deep green, charcoal, and warm gold. No people, violence, text, logos, or recognizable copyrighted characters. Keep all focal elements within the upper 65% and central 80% of the composition, leaving the lower area clear for an Arabic information panel.",
+      "title": "The Gentlemen",
+      "caption": "تصميم أُعد بمساعدة الذكاء الاصطناعي.\n\nمسلسل تلفزيوني يمزج بين دراما الجريمة والكوميديا السوداء.\n\n#مسلسلات #سينما #ترشيحات #ماذا_تشاهد #أفلام\n\nشاهدها على سيرفراتنا بجودة عالية وبدون تقطيع ⚡🏆",
+      "hashtags": [
+        "#مسلسلات",
+        "#سينما",
+        "#ترشيحات",
+        "#ماذا_تشاهد",
+        "#أفلام"
+      ],
+      "description": "مسلسل تلفزيوني يمزج بين دراما الجريمة والكوميديا السوداء.",
+      "subject_id": "wikipedia-en:72174724",
+      "subject_title": "The Gentlemen (2024 TV series)",
+      "summary": "مسلسل تلفزيوني يمزج بين دراما الجريمة والكوميديا السوداء.",
+      "source_url": "https://en.wikipedia.org/wiki/The_Gentlemen_(2024_TV_series)",
+      "cinema_details": {
+        "poster_url": "https://static.tvmaze.com/uploads/images/original_untouched/641/1603070.jpg",
+        "facts": [
+          {
+            "label": "نوع العمل",
+            "value": "مسلسل"
+          },
+          {
+            "label": "تقييم TVmaze",
+            "value": "7.7 / 10"
+          },
+          {
+            "label": "المواسم",
+            "value": "2"
+          },
+          {
+            "label": "الحلقات",
+            "value": "16"
+          },
+          {
+            "label": "بلد الإنتاج",
+            "value": "المملكة المتحدة"
+          },
+          {
+            "label": "اللغة الأصلية",
+            "value": "الإنجليزية"
+          },
+          {
+            "label": "سنة الإصدار",
+            "value": "2024"
+          },
+          {
+            "label": "تقييم Common Sense",
+            "value": "4 / 5"
+          }
+        ],
+        "genres": [
+          "مسلسل أكشن",
+          "مسلسل كوميدي",
+          "مسلسل جريمة"
+        ],
+        "cast": [
+          {
+            "name": "Theo James",
+            "image_url": "https://static.tvmaze.com/uploads/images/original_untouched/503/1259810.jpg",
+            "source_url": "https://www.tvmaze.com/people/37297/theo-james"
+          },
+          {
+            "name": "Kaya Scodelario",
+            "image_url": "https://static.tvmaze.com/uploads/images/original_untouched/503/1259813.jpg",
+            "source_url": "https://www.tvmaze.com/people/49133/kaya-scodelario"
+          },
+          {
+            "name": "Vinnie Jones",
+            "image_url": "https://static.tvmaze.com/uploads/images/original_untouched/503/1259812.jpg",
+            "source_url": "https://www.tvmaze.com/people/27206/vinnie-jones"
+          },
+          {
+            "name": "Joely Richardson",
+            "image_url": "https://static.tvmaze.com/uploads/images/original_untouched/503/1259815.jpg",
+            "source_url": "https://www.tvmaze.com/people/49263/joely-richardson"
+          }
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q115860329",
+        "tvmaze_url": "https://www.tvmaze.com/shows/64992/the-gentlemen"
+      },
+      "subject_wikidata": "Q115860329",
+      "subject_imdb": "tt13210838",
+      "subject_elcinema": null,
+      "cinema_review": {
+        "wikipedia_title": "The Gentlemen (2024 TV series)",
+        "wiki_language": "en",
+        "review_url": "https://www.commonsensemedia.org/tv-reviews/the-gentlemen",
+        "critic_rating": 4.0,
+        "rating_scale": 5,
+        "sex_nudity": "none",
+        "sexual_focus": false,
+        "reviewed_at": "2026-10-28",
+        "wikipedia_pageid": 72174724,
+        "wikidata_id": "Q115860329",
+        "imdb_id": "tt13210838",
+        "kind": "series",
+        "language": "en",
+        "rating_source": "Common Sense Media",
+        "review_note": "Review reports potentially unsuitable references, intimacy, nudity or adult themes; these do not define the work. Red viewer warning is required.",
+        "release_year": 2024,
+        "warning_required": true
+      },
+      "watch_reason": "قد يناسب محبي دراما الجريمة التي تمزج أجواءها بالكوميديا السوداء.",
+      "post_kind": "cinema"
     }
   },
   "image_requests": {
