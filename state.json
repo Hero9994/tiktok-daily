@@ -23960,7 +23960,7 @@
       "day": "2026-12-21",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-21T19:26:29.102457Z",
-      "status": "image_ready",
+      "status": "submitting",
       "created_at": "2026-12-21T19:26:29.102457Z",
       "image_attempts": 1,
       "idea": "An elegant country-estate silhouette balanced against playful, noir-inspired geometric shapes, capturing the series’ blend of crime drama and black comedy.",
@@ -24090,7 +24090,8 @@
       "video_fingerprint": "79a9daeb1bd09bfb75f87fe9f0a9c3bf866d9ef2f5f908d7ccbeee3f3f14b3cc",
       "music_file": "assets/audio/cinema.m4a",
       "music_sha256": "683b8a564f9bfd66da503ca0a0c63a8d096e2eba004bbf2aec4a9e164b2b86cd",
-      "video_url": "https://raw.githubusercontent.com/Hero9994/tiktok-daily/c6ffebd7855bfddcced7896d5b636a4f33043fd1/videos/2026-12-21-0dd1932acb.mp4"
+      "video_url": "https://raw.githubusercontent.com/Hero9994/tiktok-daily/c6ffebd7855bfddcced7896d5b636a4f33043fd1/videos/2026-12-21-0dd1932acb.mp4",
+      "attempted_at": "2026-12-21T19:25:01.199653Z"
     }
   },
   "image_requests": {
