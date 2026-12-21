@@ -23960,7 +23960,7 @@
       "day": "2026-12-21",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-21T19:26:29.102457Z",
-      "status": "content_ready",
+      "status": "image_ready",
       "created_at": "2026-12-21T19:26:29.102457Z",
       "image_attempts": 1,
       "idea": "An elegant country-estate silhouette balanced against playful, noir-inspired geometric shapes, capturing the series’ blend of crime drama and black comedy.",
@@ -24068,7 +24068,19 @@
         "warning_required": true
       },
       "watch_reason": "قد يناسب محبي دراما الجريمة التي تمزج أجواءها بالكوميديا السوداء.",
-      "post_kind": "cinema"
+      "post_kind": "cinema",
+      "hero_file": "2026-12-21-0dd1932acb-art.jpg",
+      "image_file": "2026-12-21-0dd1932acb-1.jpg",
+      "image_sha256": "ca2655ed80c48775a44d3c0f22a3d2fddf0947d3866fcae6f8fa29be09761a2f",
+      "image_dhash": "9696093e39793cf8",
+      "image_assets": [
+        {
+          "file": "2026-12-21-0dd1932acb-1.jpg",
+          "sha256": "ca2655ed80c48775a44d3c0f22a3d2fddf0947d3866fcae6f8fa29be09761a2f"
+        }
+      ],
+      "football_template": null,
+      "cinema_template": "cinema-reference-reviewed-warning-v4"
     }
   },
   "image_requests": {
