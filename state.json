@@ -24102,9 +24102,80 @@
       "day": "2026-12-22",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-22T17:13:57.688025Z",
-      "status": "planned",
+      "status": "content_ready",
       "created_at": "2026-12-22T17:13:57.688025Z",
-      "image_attempts": 0
+      "image_attempts": 0,
+      "idea": "An intimate visual metaphor for contemporary dramatic storytelling, using layered shadows and a single warm light to suggest emotional depth.",
+      "prompt": "Create original abstract cinematic artwork inspired by an Egyptian drama series: a quiet interior suggested through geometric shapes, layered translucent forms, and a warm beam of light meeting cool shadows, conveying emotional depth without depicting a specific scene. Refined cinematic color grading, subtle film grain, elegant composition. Keep all focal elements within the upper 65% and central 80%, leaving the lower area uncluttered for an Arabic information panel. No people, faces, text, logos, violence, or recognizable copyrighted characters; not an official poster.",
+      "title": "خلي بالك من زيزي",
+      "caption": "تنبيه: قد يتضمن العمل مشاهد غير مناسبة\n\nتصميم أُعد بمساعدة الذكاء الاصطناعي.\n\nمسلسل درامي مصري.\n\n#مسلسلات #سينما #ترشيحات #أفلام #ماذا_تشاهد\n\nشاهدها على سيرفراتنا بجودة عالية وبدون تقطيع ⚡🏆",
+      "hashtags": [
+        "#مسلسلات",
+        "#سينما",
+        "#ترشيحات",
+        "#أفلام",
+        "#ماذا_تشاهد"
+      ],
+      "description": "مسلسل درامي مصري.",
+      "subject_id": "wikipedia-ar:8263731",
+      "subject_title": "خلي بالك من زيزي (مسلسل)",
+      "summary": "مسلسل درامي مصري.",
+      "source_url": "https://ar.wikipedia.org/wiki/%D8%AE%D9%84%D9%8A_%D8%A8%D8%A7%D9%84%D9%83_%D9%85%D9%86_%D8%B2%D9%8A%D8%B2%D9%8A_(%D9%85%D8%B3%D9%84%D8%B3%D9%84)",
+      "cinema_details": {
+        "poster_url": "https://media0106.elcinema.com/uploads/_320x_f9be56df80b6c9ce456ba420aa06a917427de1a1c587516a7b2c954b389af573.jpg",
+        "facts": [
+          {
+            "label": "نوع العمل",
+            "value": "مسلسل"
+          },
+          {
+            "label": "بلد الإنتاج",
+            "value": "مصر"
+          },
+          {
+            "label": "سنة الإصدار",
+            "value": "2021"
+          },
+          {
+            "label": "تقييم السينما.كوم",
+            "value": "7.9 / 10"
+          }
+        ],
+        "genres": [],
+        "cast": [],
+        "source_url": "https://www.wikidata.org/wiki/Q106692962",
+        "tvmaze_url": null
+      },
+      "subject_wikidata": "Q106692962",
+      "subject_imdb": null,
+      "subject_elcinema": "2067890",
+      "cinema_review": {
+        "wikipedia_title": "خلي بالك من زيزي (مسلسل)",
+        "wikipedia_pageid": 8263731,
+        "wikidata_id": "Q106692962",
+        "imdb_id": null,
+        "wiki_language": "ar",
+        "release_year": 2021,
+        "kind": "series",
+        "language": "ar",
+        "elcinema_id": "2067890",
+        "review_url": "https://elcinema.com/work/2067890/",
+        "critic_rating": 7.9,
+        "rating_votes_lower_bound": 390,
+        "poster_url": "https://media0106.elcinema.com/uploads/_320x_f9be56df80b6c9ce456ba420aa06a917427de1a1c587516a7b2c954b389af573.jpg",
+        "production_country": "EG",
+        "rating_source": "ElCinema",
+        "rating_scale": 10,
+        "sexual_focus": false,
+        "sex_nudity": "occasional_mature",
+        "reviewed_at": "2026-10-28",
+        "warning_required": true,
+        "content_review_basis": "synopsis_and_genre",
+        "review_note": "Arabic synopsis and work genre reviewed; narrative is not principally erotic. Adult scenes may occur; not a scene-by-scene audit.",
+        "source_identity_check": "Arabic title, release year and work kind matched to the source page"
+      },
+      "watch_reason": "قد يناسب محبي المسلسلات الدرامية المصرية.",
+      "post_kind": "cinema"
     }
   },
   "image_requests": {
