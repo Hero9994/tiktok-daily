@@ -24209,7 +24209,7 @@
       "day": "2026-12-23",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-23T17:46:25.062937Z",
-      "status": "content_ready",
+      "status": "image_ready",
       "created_at": "2026-12-23T17:46:25.062937Z",
       "image_attempts": 1,
       "idea": "A playful visual collision between musical rhythm and dreamlike fantasy, expressed through mirrored colors and floating stage-inspired shapes.",
@@ -24307,7 +24307,19 @@
         "automatic_review": true
       },
       "watch_reason": "قد يناسب محبّي الكوميديا الموسيقية والأجواء الفانتازية.",
-      "post_kind": "cinema"
+      "post_kind": "cinema",
+      "hero_file": "2026-12-23-b25102e88d-art.jpg",
+      "image_file": "2026-12-23-b25102e88d-1.jpg",
+      "image_sha256": "2b7b27cb828aca76e68979991661ec8b65188213420cb04ab88163a56e267c61",
+      "image_dhash": "6c8da836393838dc",
+      "image_assets": [
+        {
+          "file": "2026-12-23-b25102e88d-1.jpg",
+          "sha256": "2b7b27cb828aca76e68979991661ec8b65188213420cb04ab88163a56e267c61"
+        }
+      ],
+      "football_template": null,
+      "cinema_template": "cinema-reference-reviewed-warning-v4"
     }
   },
   "image_requests": {
