@@ -24341,7 +24341,7 @@
       "day": "2026-12-24",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-24T17:35:04.829608Z",
-      "status": "accepted",
+      "status": "sent",
       "created_at": "2026-12-24T17:35:04.829608Z",
       "image_attempts": 1,
       "idea": "A playful, Egyptian-comedy-inspired arrangement of colorful geometric forms with the rhythm of a lively stage.",
@@ -24470,8 +24470,10 @@
       "video_url": "https://raw.githubusercontent.com/Hero9994/tiktok-daily/16032f36f33bb60ac88988b87b8e60a04675cdde/videos/2026-12-24-aad6a5c932.mp4",
       "attempted_at": "2026-12-24T17:33:33.409849Z",
       "post_id": "6b2d57e7799bc4be8f2a9e7f",
-      "buffer_status": "sending",
-      "last_checked_at": "2026-12-24T17:35:45.499365Z"
+      "buffer_status": "sent",
+      "last_checked_at": "2026-12-24T17:49:48.352625Z",
+      "sent_at": "2026-12-24T17:37:17.832Z",
+      "external_link": "https://tiktok.com/@tk.player7/video/7722925637920476449"
     }
   },
   "image_requests": {
