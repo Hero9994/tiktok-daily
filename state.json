@@ -24341,9 +24341,111 @@
       "day": "2026-12-24",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-24T17:35:04.829608Z",
-      "status": "planned",
+      "status": "content_ready",
       "created_at": "2026-12-24T17:35:04.829608Z",
-      "image_attempts": 0
+      "image_attempts": 0,
+      "idea": "A playful, Egyptian-comedy-inspired arrangement of colorful geometric forms with the rhythm of a lively stage.",
+      "prompt": "Create original abstract cinematic art inspired by the cheerful energy of an Egyptian comedy film: vibrant geometric shapes, playful visual rhythm, and warm theatrical lighting. No people, faces, logos, text, or recognizable copyrighted elements. Keep all focal elements within the upper 65% and central 80% of the canvas, leaving the lower area uncluttered for an Arabic information panel.",
+      "title": "وقفة رجالة",
+      "caption": "تنبيه: قد يتضمن العمل مشاهد غير مناسبة\n\nتصميم أُعد بمساعدة الذكاء الاصطناعي.\n\nفيلم كوميدي مصري من إنتاج سنة 2021.\n\n#أفلام #سينما #ترشيحات #ماذا_تشاهد #مسلسلات\n\nشاهدها على سيرفراتنا بجودة عالية وبدون تقطيع ⚡🏆",
+      "hashtags": [
+        "#أفلام",
+        "#سينما",
+        "#ترشيحات",
+        "#ماذا_تشاهد",
+        "#مسلسلات"
+      ],
+      "description": "فيلم كوميدي مصري من إنتاج سنة 2021.",
+      "subject_id": "wikipedia-ar:8068029",
+      "subject_title": "وقفة رجالة (فلم)",
+      "summary": "فيلم كوميدي مصري من إنتاج سنة 2021.",
+      "source_url": "https://ar.wikipedia.org/wiki/%D9%88%D9%82%D9%81%D8%A9_%D8%B1%D8%AC%D8%A7%D9%84%D8%A9_(%D9%81%D9%84%D9%85)",
+      "cinema_details": {
+        "poster_url": "https://upload.wikimedia.org/wikipedia/ar/5/5c/%D9%85%D9%84%D8%B5%D9%82_%D9%81%D9%8A%D9%84%D9%85_%D9%88%D9%82%D9%81%D8%A9_%D8%B1%D8%AC%D8%A7%D9%84%D8%A9_%282021%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "facts": [
+          {
+            "label": "نوع العمل",
+            "value": "فيلم"
+          },
+          {
+            "label": "سنة الإصدار",
+            "value": "2021"
+          },
+          {
+            "label": "المدة",
+            "value": "112 دقيقة"
+          },
+          {
+            "label": "بلد الإنتاج",
+            "value": "مصر"
+          },
+          {
+            "label": "اللغة الأصلية",
+            "value": "العربية"
+          },
+          {
+            "label": "تقييم السينما.كوم",
+            "value": "8.2 / 10"
+          }
+        ],
+        "genres": [
+          "فلم كوميدي"
+        ],
+        "cast": [
+          {
+            "name": "ماجد الكدواني",
+            "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maged%20El%20Kedwany.jpg?width=300",
+            "source_url": "https://www.wikidata.org/wiki/Q5290057"
+          },
+          {
+            "name": "بيومي فؤاد",
+            "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%A8%D9%8A%D9%88%D9%85%D9%8A%20%D9%81%D8%A4%D8%A7%D8%AF.png?width=300",
+            "source_url": "https://www.wikidata.org/wiki/Q18594203"
+          },
+          {
+            "name": "سيد رجب",
+            "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sayed%20Ragab.jpg?width=300",
+            "source_url": "https://www.wikidata.org/wiki/Q16121452"
+          },
+          {
+            "name": "شريف دسوقي",
+            "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D8%B4%D8%B1%D9%8A%D9%81%20%D8%AF%D8%B3%D9%88%D9%82%D9%8A.jpg?width=300",
+            "source_url": "https://www.wikidata.org/wiki/Q98094332"
+          }
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q104814965",
+        "tvmaze_url": null
+      },
+      "subject_wikidata": "Q104814965",
+      "subject_imdb": "tt13758760",
+      "subject_elcinema": "2066560",
+      "cinema_review": {
+        "wikipedia_title": "وقفة رجالة (فلم)",
+        "wikipedia_pageid": 8068029,
+        "wikidata_id": "Q104814965",
+        "imdb_id": "tt13758760",
+        "wiki_language": "ar",
+        "release_year": 2021,
+        "kind": "film",
+        "language": "ar",
+        "elcinema_id": "2066560",
+        "review_url": "https://elcinema.com/work/2066560/",
+        "critic_rating": 8.2,
+        "rating_votes_lower_bound": 361,
+        "poster_url": "https://media0106.elcinema.com/uploads/_320x_ee7d1e70db1abdcbd1357e88553b9dd7330ca8357cb633fbb6350caeb3a676ca.jpg",
+        "production_country": "EG",
+        "rating_source": "ElCinema",
+        "rating_scale": 10,
+        "sexual_focus": false,
+        "sex_nudity": "occasional_mature",
+        "reviewed_at": "2026-10-28",
+        "warning_required": true,
+        "content_review_basis": "synopsis_and_genre",
+        "review_note": "Arabic synopsis and work genre reviewed; narrative is not principally erotic. Adult scenes may occur; not a scene-by-scene audit.",
+        "source_identity_check": "Arabic title, release year and work kind matched to the source page"
+      },
+      "watch_reason": "قد يناسب محبي الأفلام الكوميدية المصرية.",
+      "post_kind": "cinema"
     }
   },
   "image_requests": {
