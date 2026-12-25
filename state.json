@@ -24615,7 +24615,7 @@
       "day": "2026-12-25",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-25T15:00:00Z",
-      "status": "accepted",
+      "status": "sent",
       "created_at": "2026-12-25T11:05:19.594086Z",
       "image_attempts": 1,
       "idea": "A quiet, atmospheric journey through nature reclaiming a vanished civilization.",
@@ -24748,8 +24748,10 @@
       "video_url": "https://raw.githubusercontent.com/Hero9994/tiktok-daily/c0f824762e3c59167c665c8a02cf05993648e8dc/videos/2026-12-25-70b410da0a.mp4",
       "attempted_at": "2026-12-25T11:03:45.685120Z",
       "post_id": "6b2e4e0b2b0a871074c7382a",
-      "buffer_status": "scheduled",
-      "last_checked_at": "2026-12-25T11:05:47.355615Z"
+      "buffer_status": "sent",
+      "last_checked_at": "2026-12-25T17:30:20.671688Z",
+      "sent_at": "2026-12-25T15:02:05.804Z",
+      "external_link": "https://tiktok.com/@tk.player7/video/7723256876418207015"
     }
   },
   "image_requests": {
