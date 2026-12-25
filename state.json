@@ -24613,7 +24613,7 @@
       "day": "2026-12-25",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-25T15:00:00Z",
-      "status": "content_ready",
+      "status": "image_ready",
       "created_at": "2026-12-25T11:05:19.594086Z",
       "image_attempts": 1,
       "idea": "A quiet, atmospheric journey through nature reclaiming a vanished civilization.",
@@ -24721,7 +24721,19 @@
         "warning_required": true
       },
       "watch_reason": "قد تناسب محبي دراما ما بعد نهاية العالم والرحلات وسط عالم تغيّرت ملامحه.",
-      "post_kind": "cinema"
+      "post_kind": "cinema",
+      "hero_file": "2026-12-25-70b410da0a-art.jpg",
+      "image_file": "2026-12-25-70b410da0a-1.jpg",
+      "image_sha256": "3a5319f0a479e9417484b8580a7bdd5a1787d6114af9bd9de06aff158f68b2bc",
+      "image_dhash": "a6a48a3638584cc0",
+      "image_assets": [
+        {
+          "file": "2026-12-25-70b410da0a-1.jpg",
+          "sha256": "3a5319f0a479e9417484b8580a7bdd5a1787d6114af9bd9de06aff158f68b2bc"
+        }
+      ],
+      "football_template": null,
+      "cinema_template": "cinema-reference-reviewed-warning-v4"
     }
   },
   "image_requests": {
