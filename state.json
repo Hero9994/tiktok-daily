@@ -24876,7 +24876,7 @@
       "due_at": "2026-12-26T16:39:58.399188Z",
       "status": "content_ready",
       "created_at": "2026-12-26T16:39:58.399188Z",
-      "image_attempts": 0,
+      "image_attempts": 1,
       "idea": "An abstract social-drama composition built from layered architectural shapes and contrasting pools of light, suggesting the complexity of everyday society without depicting specific events.",
       "prompt": "Create original abstract cinematic art inspired by a Syrian social television drama: layered geometric architectural forms, subtle window-like grids, and contrasting warm and cool light creating a thoughtful, human-scale mood. No people, no text, no logos, no recognizable locations or copyrighted imagery. Keep all focal elements within the upper 65% and central 80% of the frame, leaving the bottom area visually quiet for an Arabic information panel.",
       "title": "كسر عضم",
