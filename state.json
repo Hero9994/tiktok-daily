@@ -24874,9 +24874,76 @@
       "day": "2026-12-26",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-26T16:39:58.399188Z",
-      "status": "planned",
+      "status": "content_ready",
       "created_at": "2026-12-26T16:39:58.399188Z",
-      "image_attempts": 0
+      "image_attempts": 0,
+      "idea": "An abstract social-drama composition built from layered architectural shapes and contrasting pools of light, suggesting the complexity of everyday society without depicting specific events.",
+      "prompt": "Create original abstract cinematic art inspired by a Syrian social television drama: layered geometric architectural forms, subtle window-like grids, and contrasting warm and cool light creating a thoughtful, human-scale mood. No people, no text, no logos, no recognizable locations or copyrighted imagery. Keep all focal elements within the upper 65% and central 80% of the frame, leaving the bottom area visually quiet for an Arabic information panel.",
+      "title": "كسر عضم",
+      "caption": "تنبيه: قد يتضمن العمل مشاهد غير مناسبة\n\nتصميم أُعد بمساعدة الذكاء الاصطناعي.\n\nمسلسل تلفزيوني اجتماعي سوري أُنتج في سوريا عام 2022.\n\n#مسلسلات #سينما #ترشيحات #ماذا_تشاهد #أفلام\n\nشاهدها على سيرفراتنا بجودة عالية وبدون تقطيع ⚡🏆",
+      "hashtags": [
+        "#مسلسلات",
+        "#سينما",
+        "#ترشيحات",
+        "#ماذا_تشاهد",
+        "#أفلام"
+      ],
+      "description": "مسلسل تلفزيوني اجتماعي سوري أُنتج في سوريا عام 2022.",
+      "subject_id": "wikipedia-ar:8718308",
+      "subject_title": "كسر عضم (مسلسل)",
+      "summary": "مسلسل تلفزيوني اجتماعي سوري أُنتج في سوريا عام 2022.",
+      "source_url": "https://ar.wikipedia.org/wiki/%D9%83%D8%B3%D8%B1_%D8%B9%D8%B6%D9%85_(%D9%85%D8%B3%D9%84%D8%B3%D9%84)",
+      "cinema_details": {
+        "poster_url": "https://media0106.elcinema.com/uploads/_320x_2f105a78639a3431b91ffcfbc400c069ef1b4018544a29c369669bebcc76cb74.jpg",
+        "facts": [
+          {
+            "label": "نوع العمل",
+            "value": "مسلسل"
+          },
+          {
+            "label": "سنة الإصدار",
+            "value": "2022"
+          },
+          {
+            "label": "تقييم السينما.كوم",
+            "value": "7.8 / 10"
+          }
+        ],
+        "genres": [],
+        "cast": [],
+        "source_url": "https://www.wikidata.org/wiki/Q125491525",
+        "tvmaze_url": null
+      },
+      "subject_wikidata": "Q125491525",
+      "subject_imdb": null,
+      "subject_elcinema": "2071005",
+      "cinema_review": {
+        "wikipedia_title": "كسر عضم (مسلسل)",
+        "wikipedia_pageid": 8718308,
+        "wikidata_id": "Q125491525",
+        "imdb_id": null,
+        "wiki_language": "ar",
+        "release_year": 2022,
+        "kind": "series",
+        "language": "ar",
+        "elcinema_id": "2071005",
+        "review_url": "https://elcinema.com/work/2071005/",
+        "critic_rating": 7.8,
+        "rating_votes_lower_bound": 83,
+        "poster_url": "https://media0106.elcinema.com/uploads/_320x_2f105a78639a3431b91ffcfbc400c069ef1b4018544a29c369669bebcc76cb74.jpg",
+        "production_country": "SY",
+        "rating_source": "ElCinema",
+        "rating_scale": 10,
+        "sexual_focus": false,
+        "sex_nudity": "occasional_mature",
+        "reviewed_at": "2026-10-28",
+        "warning_required": true,
+        "content_review_basis": "synopsis_and_genre",
+        "review_note": "Arabic synopsis and work genre reviewed; narrative is not principally erotic. Adult scenes may occur; not a scene-by-scene audit.",
+        "source_identity_check": "Arabic title, release year and work kind matched to the source page"
+      },
+      "watch_reason": "قد يناسب محبي المسلسلات الاجتماعية ذات الطابع الدرامي.",
+      "post_kind": "cinema"
     }
   },
   "image_requests": {
