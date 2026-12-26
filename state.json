@@ -24876,7 +24876,7 @@
       "day": "2026-12-26",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-26T16:39:58.399188Z",
-      "status": "accepted",
+      "status": "sent",
       "created_at": "2026-12-26T16:39:58.399188Z",
       "image_attempts": 1,
       "idea": "An abstract social-drama composition built from layered architectural shapes and contrasting pools of light, suggesting the complexity of everyday society without depicting specific events.",
@@ -24970,8 +24970,10 @@
       "video_url": "https://raw.githubusercontent.com/Hero9994/tiktok-daily/45ae20aa2825372eafe515893fc631498c9c889a/videos/2026-12-26-69a64f1eb1.mp4",
       "attempted_at": "2026-12-26T16:38:25.166614Z",
       "post_id": "6b2fedfa3b7750b7ea1149f7",
-      "buffer_status": "sending",
-      "last_checked_at": "2026-12-26T16:40:37.081926Z"
+      "buffer_status": "sent",
+      "last_checked_at": "2026-12-26T16:46:59.763789Z",
+      "sent_at": "2026-12-26T16:42:10.750Z",
+      "external_link": "https://tiktok.com/@tk.player7/video/7723653585698917665"
     }
   },
   "image_requests": {
