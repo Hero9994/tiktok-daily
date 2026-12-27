@@ -24979,9 +24979,82 @@
       "day": "2026-12-27",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-27T15:00:00Z",
-      "status": "planned",
+      "status": "content_ready",
       "created_at": "2026-12-27T13:57:51.261482Z",
-      "image_attempts": 0
+      "image_attempts": 0,
+      "idea": "A luminous aerial fantasy landscape where abstract wing-like forms weave through clouds, suggesting discovery, friendship, and a world of dragons.",
+      "prompt": "Create original abstract cinematic art inspired by animated fantasy: a vast sky of layered teal clouds and warm golden light, with elegant, nonliteral wing-like shapes drifting above distant mountain silhouettes. Evoke wonder, discovery, and adventure without depicting characters, identifiable dragons, people, logos, or text. Keep all focal elements within the upper 65% and central 80% of the frame, leaving the bottom area calm and uncluttered for an Arabic information panel.",
+      "title": "كيف تروض تنينك 2",
+      "caption": "تصميم أُعد بمساعدة الذكاء الاصطناعي.\n\nبعد خمس سنوات من أحداث الفيلم الأول، يواجه هيكاب وأصدقاؤه اكتشافات جديدة وخطرًا يهدد العالم بجيش من التنانين، في مغامرة فانتازيا رسوم متحركة.\n\n#أفلام #سينما #ترشيحات #ماذا_تشاهد #مسلسلات\n\nشاهدها على سيرفراتنا بجودة عالية وبدون تقطيع ⚡🏆",
+      "hashtags": [
+        "#أفلام",
+        "#سينما",
+        "#ترشيحات",
+        "#ماذا_تشاهد",
+        "#مسلسلات"
+      ],
+      "description": "بعد خمس سنوات من أحداث الفيلم الأول، يواجه هيكاب وأصدقاؤه اكتشافات جديدة وخطرًا يهدد العالم بجيش من التنانين، في مغامرة فانتازيا رسوم متحركة.",
+      "subject_id": "wikipedia-en:32220715",
+      "subject_title": "How to Train Your Dragon 2",
+      "summary": "بعد خمس سنوات من أحداث الفيلم الأول، يواجه هيكاب وأصدقاؤه اكتشافات جديدة وخطرًا يهدد العالم بجيش من التنانين، في مغامرة فانتازيا رسوم متحركة.",
+      "source_url": "https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_2",
+      "cinema_details": {
+        "poster_url": "https://upload.wikimedia.org/wikipedia/en/a/af/How_to_Train_Your_Dragon_2_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "facts": [
+          {
+            "label": "نوع العمل",
+            "value": "فيلم"
+          },
+          {
+            "label": "سنة الإصدار",
+            "value": "2014"
+          },
+          {
+            "label": "المدة",
+            "value": "105 دقيقة"
+          },
+          {
+            "label": "بلد الإنتاج",
+            "value": "الولايات المتحدة"
+          },
+          {
+            "label": "اللغة الأصلية",
+            "value": "الإنجليزية"
+          },
+          {
+            "label": "تقييم Common Sense",
+            "value": "5 / 5"
+          }
+        ],
+        "genres": [
+          "فلم خيال",
+          "فلم عائلي",
+          "فلم حركة"
+        ],
+        "cast": [],
+        "source_url": "https://www.wikidata.org/wiki/Q10298666",
+        "tvmaze_url": null
+      },
+      "subject_wikidata": "Q10298666",
+      "subject_imdb": "tt1646971",
+      "subject_elcinema": null,
+      "cinema_review": {
+        "wikipedia_title": "How to Train Your Dragon 2",
+        "review_url": "https://www.commonsensemedia.org/movie-reviews/how-to-train-your-dragon-2",
+        "critic_rating": 5.0,
+        "rating_scale": 5,
+        "sex_nudity": "brief_romance_only",
+        "reviewed_at": "2026-10-28",
+        "wikipedia_pageid": 32220715,
+        "wikidata_id": "Q10298666",
+        "imdb_id": "tt1646971",
+        "kind": "film",
+        "rating_source": "Common Sense Media",
+        "review_note": "Content guide reports mild affection, romance or verbal references; no explicit sexual scenes or nudity.",
+        "release_year": 2014
+      },
+      "watch_reason": "قد يعجب محبي مغامرات الفانتازيا وأفلام الرسوم المتحركة ذات العوالم الخيالية.",
+      "post_kind": "cinema"
     }
   },
   "image_requests": {
