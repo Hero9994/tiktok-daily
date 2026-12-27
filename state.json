@@ -24979,7 +24979,7 @@
       "day": "2026-12-27",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-27T15:00:00Z",
-      "status": "accepted",
+      "status": "sent",
       "created_at": "2026-12-27T13:57:51.261482Z",
       "image_attempts": 1,
       "idea": "A luminous aerial fantasy landscape where abstract wing-like forms weave through clouds, suggesting discovery, friendship, and a world of dragons.",
@@ -25079,8 +25079,10 @@
       "video_url": "https://raw.githubusercontent.com/Hero9994/tiktok-daily/9df970aaa0e4ff245b1164e2d515645bdabd8932/videos/2026-12-27-eede1a20ab.mp4",
       "attempted_at": "2026-12-27T13:56:23.579176Z",
       "post_id": "6b311981cd21efd26293c9db",
-      "buffer_status": "scheduled",
-      "last_checked_at": "2026-12-27T13:58:25.473962Z"
+      "buffer_status": "sent",
+      "last_checked_at": "2026-12-27T17:17:10.185447Z",
+      "sent_at": "2026-12-27T15:01:17.973Z",
+      "external_link": "https://tiktok.com/@tk.player7/video/7723998870308490535"
     }
   },
   "image_requests": {
