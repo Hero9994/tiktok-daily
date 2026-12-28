@@ -25188,7 +25188,7 @@
       "day": "2026-12-28",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-28T15:00:00Z",
-      "status": "content_ready",
+      "status": "image_ready",
       "created_at": "2026-12-28T12:33:23.131230Z",
       "image_attempts": 1,
       "idea": "A visual metaphor for a journey from uncertainty toward an Olympic dream, using a winding ribbon of water that transforms into swimming-lane geometry.",
@@ -25287,7 +25287,19 @@
         "production_country": "GB"
       },
       "watch_reason": "قد تناسب محبي الدراما الرياضية والسير الذاتية عن الطموح والرحلات الشاقة.",
-      "post_kind": "cinema"
+      "post_kind": "cinema",
+      "hero_file": "2026-12-28-9aa650b08f-art.jpg",
+      "image_file": "2026-12-28-9aa650b08f-1.jpg",
+      "image_sha256": "920d3a10ad7c5bf6f67028a885ded807f49a22fccab572b3cded37b1bdc856c7",
+      "image_dhash": "b696a833333a38f8",
+      "image_assets": [
+        {
+          "file": "2026-12-28-9aa650b08f-1.jpg",
+          "sha256": "920d3a10ad7c5bf6f67028a885ded807f49a22fccab572b3cded37b1bdc856c7"
+        }
+      ],
+      "football_template": null,
+      "cinema_template": "cinema-reference-reviewed-warning-v4"
     }
   },
   "image_requests": {
