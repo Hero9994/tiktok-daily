@@ -25188,9 +25188,106 @@
       "day": "2026-12-28",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-28T15:00:00Z",
-      "status": "planned",
+      "status": "content_ready",
       "created_at": "2026-12-28T12:33:23.131230Z",
-      "image_attempts": 0
+      "image_attempts": 0,
+      "idea": "A visual metaphor for a journey from uncertainty toward an Olympic dream, using a winding ribbon of water that transforms into swimming-lane geometry.",
+      "prompt": "Create original abstract cinematic artwork inspired by a biographical sports drama: a deep blue sea flowing into luminous turquoise swimming lanes, with a small golden horizon suggesting hope and a subtle sense of distance. Elegant painterly textures, restrained dramatic lighting, atmospheric and uplifting. No people, no text, no logos, no flags, no recognizable locations or copyrighted imagery. Keep all focal elements within the upper 65% and central 80% of the frame; leave the lower area visually calm for an Arabic information panel.",
+      "title": "The Swimmers",
+      "caption": "تصميم أُعد بمساعدة الذكاء الاصطناعي.\n\nدراما رياضية وسيرة ذاتية عن أختين شابتين تخوضان رحلة محفوفة بالمخاطر من سوريا إلى ريو دي جانيرو، بينما تتنافس إحداهما في أولمبياد 2016.\n\n#أفلام #سينما #ترشيحات #ماذا_تشاهد #مسلسلات\n\nشاهدها على سيرفراتنا بجودة عالية وبدون تقطيع ⚡🏆",
+      "hashtags": [
+        "#أفلام",
+        "#سينما",
+        "#ترشيحات",
+        "#ماذا_تشاهد",
+        "#مسلسلات"
+      ],
+      "description": "دراما رياضية وسيرة ذاتية عن أختين شابتين تخوضان رحلة محفوفة بالمخاطر من سوريا إلى ريو دي جانيرو، بينما تتنافس إحداهما في أولمبياد 2016.",
+      "subject_id": "wikipedia-en:67450679",
+      "subject_title": "The Swimmers (2022 film)",
+      "summary": "دراما رياضية وسيرة ذاتية عن أختين شابتين تخوضان رحلة محفوفة بالمخاطر من سوريا إلى ريو دي جانيرو، بينما تتنافس إحداهما في أولمبياد 2016.",
+      "source_url": "https://en.wikipedia.org/wiki/The_Swimmers_(2022_film)",
+      "cinema_details": {
+        "poster_url": "https://upload.wikimedia.org/wikipedia/en/9/99/The_Swimmers.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "facts": [
+          {
+            "label": "نوع العمل",
+            "value": "فيلم"
+          },
+          {
+            "label": "سنة الإصدار",
+            "value": "2022"
+          },
+          {
+            "label": "المدة",
+            "value": "134 دقيقة"
+          },
+          {
+            "label": "بلد الإنتاج",
+            "value": "الولايات المتحدة"
+          },
+          {
+            "label": "اللغة الأصلية",
+            "value": "الإنجليزية"
+          },
+          {
+            "label": "تقييم Common Sense",
+            "value": "4 / 5"
+          }
+        ],
+        "genres": [
+          "فلم دراما"
+        ],
+        "cast": [
+          {
+            "name": "يسرى مارديني",
+            "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yusra%20Mardini%20%28cropped%29.jpg?width=300",
+            "source_url": "https://www.wikidata.org/wiki/Q23701408"
+          },
+          {
+            "name": "منال عيسى",
+            "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Manal%20Issa%2079th%20Locarno%20Film%20Festival%20-25%20%28cropped%29.jpg?width=300",
+            "source_url": "https://www.wikidata.org/wiki/Q26837226"
+          },
+          {
+            "name": "أحمد مالك",
+            "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ahmed%20Malek%20at%20the%202025%20El%20Gouna%20Film%20Festival.jpg?width=300",
+            "source_url": "https://www.wikidata.org/wiki/Q16119803"
+          },
+          {
+            "name": "ماتياس شفيغوفر",
+            "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MJK%2033812%20Matthias%20Schweigh%C3%B6fer%20%28Medienboard-Party%202019%29%20cropped.jpg?width=300",
+            "source_url": "https://www.wikidata.org/wiki/Q64645"
+          }
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q106706738",
+        "tvmaze_url": null
+      },
+      "subject_wikidata": "Q106706738",
+      "subject_imdb": "tt8745676",
+      "subject_elcinema": null,
+      "cinema_review": {
+        "wikipedia_title": "The Swimmers (2022 film)",
+        "wiki_language": "en",
+        "review_url": "https://www.commonsensemedia.org/movie-reviews/the-swimmers",
+        "critic_rating": 4.0,
+        "rating_scale": 5,
+        "sex_nudity": "none",
+        "sexual_focus": false,
+        "reviewed_at": "2026-10-28",
+        "wikipedia_pageid": 67450679,
+        "wikidata_id": "Q106706738",
+        "imdb_id": "tt8745676",
+        "kind": "film",
+        "language": "ar",
+        "rating_source": "Common Sense Media",
+        "review_note": "Review reports potentially unsuitable references, intimacy, nudity or adult themes; these do not define the work. Red viewer warning is required.",
+        "release_year": 2022,
+        "warning_required": true,
+        "production_country": "GB"
+      },
+      "watch_reason": "قد تناسب محبي الدراما الرياضية والسير الذاتية عن الطموح والرحلات الشاقة.",
+      "post_kind": "cinema"
     }
   },
   "image_requests": {
