@@ -25190,7 +25190,7 @@
       "day": "2026-12-28",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-28T15:00:00Z",
-      "status": "accepted",
+      "status": "sent",
       "created_at": "2026-12-28T12:33:23.131230Z",
       "image_attempts": 1,
       "idea": "A visual metaphor for a journey from uncertainty toward an Olympic dream, using a winding ribbon of water that transforms into swimming-lane geometry.",
@@ -25314,8 +25314,10 @@
       "video_url": "https://raw.githubusercontent.com/Hero9994/tiktok-daily/e71b982ac5b920e20630c19090dbbe0c57bf440e/videos/2026-12-28-9aa650b08f.mp4",
       "attempted_at": "2026-12-28T12:31:55.897686Z",
       "post_id": "6b32573608f19e7bb3f8a79a",
-      "buffer_status": "scheduled",
-      "last_checked_at": "2026-12-28T12:33:58.118907Z"
+      "buffer_status": "sent",
+      "last_checked_at": "2026-12-28T21:23:05.610716Z",
+      "sent_at": "2026-12-28T15:02:24.760Z",
+      "external_link": "https://www.tiktok.com/@tk.player7/video/7724370201428495655?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
     }
   },
   "image_requests": {
