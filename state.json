@@ -25474,7 +25474,7 @@
       "day": "2026-12-29",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-29T15:00:00Z",
-      "status": "content_ready",
+      "status": "image_ready",
       "created_at": "2026-12-29T13:58:27.060410Z",
       "image_attempts": 1,
       "idea": "An original, dreamlike fantasy landscape where a luminous constellation curls into the silhouette of a distant dragon above a crystalline valley.",
@@ -25578,7 +25578,19 @@
         "release_year": 2018
       },
       "watch_reason": "قد يناسب محبي مسلسلات الفانتازيا المتحركة.",
-      "post_kind": "cinema"
+      "post_kind": "cinema",
+      "hero_file": "2026-12-29-79e84d6914-art.jpg",
+      "image_file": "2026-12-29-79e84d6914-1.jpg",
+      "image_sha256": "6d87c8b5557e0231c0802a0c5e60c76b396196dadf2bec6cfe544e65028a1419",
+      "image_dhash": "b2d2a53c3c3e3ffa",
+      "image_assets": [
+        {
+          "file": "2026-12-29-79e84d6914-1.jpg",
+          "sha256": "6d87c8b5557e0231c0802a0c5e60c76b396196dadf2bec6cfe544e65028a1419"
+        }
+      ],
+      "football_template": null,
+      "cinema_template": "cinema-reference-reviewed-warning-v4"
     }
   },
   "image_requests": {
