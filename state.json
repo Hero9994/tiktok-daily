@@ -25476,7 +25476,7 @@
       "day": "2026-12-29",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-29T15:00:00Z",
-      "status": "accepted",
+      "status": "sent",
       "created_at": "2026-12-29T13:58:27.060410Z",
       "image_attempts": 1,
       "idea": "An original, dreamlike fantasy landscape where a luminous constellation curls into the silhouette of a distant dragon above a crystalline valley.",
@@ -25605,8 +25605,10 @@
       "video_url": "https://raw.githubusercontent.com/Hero9994/tiktok-daily/9df6f9931dd03de1fe301b4a52dc7bee55473d8b/videos/2026-12-29-79e84d6914.mp4",
       "attempted_at": "2026-12-29T13:56:58.811046Z",
       "post_id": "6b33bca58c7ad6599fc5bacf",
-      "buffer_status": "scheduled",
-      "last_checked_at": "2026-12-29T13:59:01.312680Z"
+      "buffer_status": "sent",
+      "last_checked_at": "2026-12-29T18:33:52.387961Z",
+      "sent_at": "2026-12-29T15:01:47.816Z",
+      "external_link": "https://tiktok.com/@tk.player7/video/7724741212703444263"
     }
   },
   "image_requests": {
