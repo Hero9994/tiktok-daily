@@ -25469,6 +25469,14 @@
       "post_id": "6b33bc758c7ad6599fc5a4e1",
       "buffer_status": "sending",
       "last_checked_at": "2026-12-29T13:58:25.590150Z"
+    },
+    "6ace9df3778b240e2ffd7494:2026-12-29:cinema": {
+      "day": "2026-12-29",
+      "channel": "6ace9df3778b240e2ffd7494",
+      "due_at": "2026-12-29T15:00:00Z",
+      "status": "planned",
+      "created_at": "2026-12-29T13:58:27.060410Z",
+      "image_attempts": 0
     }
   },
   "image_requests": {
