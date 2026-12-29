@@ -25474,9 +25474,111 @@
       "day": "2026-12-29",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-29T15:00:00Z",
-      "status": "planned",
+      "status": "content_ready",
       "created_at": "2026-12-29T13:58:27.060410Z",
-      "image_attempts": 0
+      "image_attempts": 0,
+      "idea": "An original, dreamlike fantasy landscape where a luminous constellation curls into the silhouette of a distant dragon above a crystalline valley.",
+      "prompt": "Create original abstract cinematic fantasy art: a vast crystalline valley under a deep twilight sky, with a flowing ribbon of luminous stars suggesting a distant dragon shape. Rich indigo, teal, and amber light, atmospheric depth, painterly animation-inspired textures. No people, no text, no logos, no recognizable copyrighted characters, no violence. Keep all focal elements within the upper 65% and central 80% of the canvas, leaving the lower area visually quiet for an Arabic information panel.",
+      "title": "The Dragon Prince",
+      "caption": "تصميم أُعد بمساعدة الذكاء الاصطناعي.\n\nمسلسل تلفزيوني متحرك من الفانتازيا، اختُتم موسمه السابع والأخير عام 2024.\n\n#مسلسلات #سينما #ترشيحات #ماذا_تشاهد #أفلام\n\nشاهدها على سيرفراتنا بجودة عالية وبدون تقطيع ⚡🏆",
+      "hashtags": [
+        "#مسلسلات",
+        "#سينما",
+        "#ترشيحات",
+        "#ماذا_تشاهد",
+        "#أفلام"
+      ],
+      "description": "مسلسل تلفزيوني متحرك من الفانتازيا، اختُتم موسمه السابع والأخير عام 2024.",
+      "subject_id": "wikipedia-en:57960893",
+      "subject_title": "The Dragon Prince",
+      "summary": "مسلسل تلفزيوني متحرك من الفانتازيا، اختُتم موسمه السابع والأخير عام 2024.",
+      "source_url": "https://en.wikipedia.org/wiki/The_Dragon_Prince",
+      "cinema_details": {
+        "poster_url": "https://static.tvmaze.com/uploads/images/original_untouched/214/536527.jpg",
+        "facts": [
+          {
+            "label": "نوع العمل",
+            "value": "مسلسل"
+          },
+          {
+            "label": "تقييم TVmaze",
+            "value": "7.8 / 10"
+          },
+          {
+            "label": "المواسم",
+            "value": "7"
+          },
+          {
+            "label": "الحلقات",
+            "value": "45"
+          },
+          {
+            "label": "بلد الإنتاج",
+            "value": "الولايات المتحدة"
+          },
+          {
+            "label": "اللغة الأصلية",
+            "value": "الإنجليزية"
+          },
+          {
+            "label": "سنة الإصدار",
+            "value": "2018"
+          },
+          {
+            "label": "تقييم Common Sense",
+            "value": "4 / 5"
+          }
+        ],
+        "genres": [
+          "فنتازيا عليا",
+          "مسلسل مغامرات",
+          "مسلسل أكشن"
+        ],
+        "cast": [
+          {
+            "name": "Jack De Sena",
+            "image_url": "https://static.tvmaze.com/uploads/images/original_untouched/470/1176464.jpg",
+            "source_url": "https://www.tvmaze.com/people/49190/jack-de-sena"
+          },
+          {
+            "name": "Paula Burrows",
+            "image_url": "https://static.tvmaze.com/uploads/images/original_untouched/470/1176465.jpg",
+            "source_url": "https://www.tvmaze.com/people/15324/paula-burrows"
+          },
+          {
+            "name": "Sasha Rojen",
+            "image_url": "https://static.tvmaze.com/uploads/images/original_untouched/470/1176466.jpg",
+            "source_url": "https://www.tvmaze.com/people/60200/sasha-rojen"
+          },
+          {
+            "name": "Jesse Inocalla",
+            "image_url": "https://static.tvmaze.com/uploads/images/original_untouched/470/1176451.jpg",
+            "source_url": "https://www.tvmaze.com/people/260928/jesse-inocalla"
+          }
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q56063967",
+        "tvmaze_url": "https://www.tvmaze.com/shows/37675/the-dragon-prince"
+      },
+      "subject_wikidata": "Q56063967",
+      "subject_imdb": "tt8688814",
+      "subject_elcinema": null,
+      "cinema_review": {
+        "wikipedia_title": "The Dragon Prince",
+        "review_url": "https://www.commonsensemedia.org/tv-reviews/the-dragon-prince",
+        "critic_rating": 4.0,
+        "rating_scale": 5,
+        "sex_nudity": "brief_romance_only",
+        "reviewed_at": "2026-10-28",
+        "wikipedia_pageid": 57960893,
+        "wikidata_id": "Q56063967",
+        "imdb_id": "tt8688814",
+        "kind": "series",
+        "rating_source": "Common Sense Media",
+        "review_note": "Content guide reports mild affection, romance or verbal references; no explicit sexual scenes or nudity.",
+        "release_year": 2018
+      },
+      "watch_reason": "قد يناسب محبي مسلسلات الفانتازيا المتحركة.",
+      "post_kind": "cinema"
     }
   },
   "image_requests": {
