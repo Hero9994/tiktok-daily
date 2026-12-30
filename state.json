@@ -25614,9 +25614,76 @@
       "day": "2026-12-30",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-30T18:00:37.230650Z",
-      "status": "planned",
+      "status": "content_ready",
       "created_at": "2026-12-30T18:00:37.230650Z",
-      "image_attempts": 0
+      "image_attempts": 0,
+      "idea": "An abstract social-drama landscape of fragmented rooftops and a distant band of warm light, evoking displacement and human resilience.",
+      "prompt": "Create original abstract cinematic artwork inspired by a social drama about displacement: layered, fragmented architectural silhouettes and a subtle path of warm light through a muted, atmospheric landscape. Restrained palette of slate blue, dusty beige, and amber; contemplative and humane, no people, no violence, no text, no logos, no recognizable copyrighted imagery. Keep all focal elements within the upper 65% and central 80% of the frame, leaving the lower area visually quiet for an Arabic information panel.",
+      "title": "غدًا نلتقي",
+      "caption": "تنبيه: قد يتضمن العمل مشاهد غير مناسبة\n\nتصميم أُعد بمساعدة الذكاء الاصطناعي.\n\nمسلسل سوري اجتماعي يسلّط الضوء على الواقع الإنساني المرير للنازحين السوريين.\n\n#مسلسلات #سينما #ترشيحات #ماذا_تشاهد #أفلام\n\nشاهدها على سيرفراتنا بجودة عالية وبدون تقطيع ⚡🏆",
+      "hashtags": [
+        "#مسلسلات",
+        "#سينما",
+        "#ترشيحات",
+        "#ماذا_تشاهد",
+        "#أفلام"
+      ],
+      "description": "مسلسل سوري اجتماعي يسلّط الضوء على الواقع الإنساني المرير للنازحين السوريين.",
+      "subject_id": "wikipedia-ar:2761355",
+      "subject_title": "غدا نلتقي",
+      "summary": "مسلسل سوري اجتماعي يسلّط الضوء على الواقع الإنساني المرير للنازحين السوريين.",
+      "source_url": "https://ar.wikipedia.org/wiki/%D8%BA%D8%AF%D8%A7_%D9%86%D9%84%D8%AA%D9%82%D9%8A",
+      "cinema_details": {
+        "poster_url": "https://media0106.elcinema.com/uploads/_320x_e142cf9bc422190368a9340f01db86ba9b1848f77deae0f51f785b1a591b70c8.jpg",
+        "facts": [
+          {
+            "label": "نوع العمل",
+            "value": "مسلسل"
+          },
+          {
+            "label": "سنة الإصدار",
+            "value": "2015"
+          },
+          {
+            "label": "تقييم السينما.كوم",
+            "value": "8 / 10"
+          }
+        ],
+        "genres": [],
+        "cast": [],
+        "source_url": "https://www.wikidata.org/wiki/Q22688979",
+        "tvmaze_url": null
+      },
+      "subject_wikidata": "Q22688979",
+      "subject_imdb": null,
+      "subject_elcinema": "2036404",
+      "cinema_review": {
+        "wikipedia_title": "غدا نلتقي",
+        "wikipedia_pageid": 2761355,
+        "wikidata_id": "Q22688979",
+        "imdb_id": null,
+        "wiki_language": "ar",
+        "release_year": 2015,
+        "kind": "series",
+        "language": "ar",
+        "elcinema_id": "2036404",
+        "review_url": "https://elcinema.com/work/2036404/",
+        "critic_rating": 8.0,
+        "rating_votes_lower_bound": 57,
+        "poster_url": "https://media0106.elcinema.com/uploads/_320x_e142cf9bc422190368a9340f01db86ba9b1848f77deae0f51f785b1a591b70c8.jpg",
+        "production_country": "SY",
+        "rating_source": "ElCinema",
+        "rating_scale": 10,
+        "sexual_focus": false,
+        "sex_nudity": "occasional_mature",
+        "reviewed_at": "2026-10-28",
+        "warning_required": true,
+        "content_review_basis": "synopsis_and_genre",
+        "review_note": "Arabic synopsis and work genre reviewed; narrative is not principally erotic. Adult scenes may occur; not a scene-by-scene audit.",
+        "source_identity_check": "Arabic title, release year and work kind matched to the source page"
+      },
+      "watch_reason": "قد يناسب محبي الأعمال الاجتماعية التي تتناول قضايا النازحين السوريين.",
+      "post_kind": "cinema"
     }
   },
   "image_requests": {
