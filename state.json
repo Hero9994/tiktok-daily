@@ -25614,7 +25614,7 @@
       "day": "2026-12-30",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-30T18:00:37.230650Z",
-      "status": "content_ready",
+      "status": "image_ready",
       "created_at": "2026-12-30T18:00:37.230650Z",
       "image_attempts": 1,
       "idea": "An abstract social-drama landscape of fragmented rooftops and a distant band of warm light, evoking displacement and human resilience.",
@@ -25683,7 +25683,19 @@
         "source_identity_check": "Arabic title, release year and work kind matched to the source page"
       },
       "watch_reason": "قد يناسب محبي الأعمال الاجتماعية التي تتناول قضايا النازحين السوريين.",
-      "post_kind": "cinema"
+      "post_kind": "cinema",
+      "hero_file": "2026-12-30-d9174705f3-art.jpg",
+      "image_file": "2026-12-30-d9174705f3-1.jpg",
+      "image_sha256": "aea58e87374506601ef0373f752c8550dbce554f054e7a04367ed3ebb543e3c8",
+      "image_dhash": "84888475793131e9",
+      "image_assets": [
+        {
+          "file": "2026-12-30-d9174705f3-1.jpg",
+          "sha256": "aea58e87374506601ef0373f752c8550dbce554f054e7a04367ed3ebb543e3c8"
+        }
+      ],
+      "football_template": null,
+      "cinema_template": "cinema-reference-reviewed-warning-v4"
     }
   },
   "image_requests": {
