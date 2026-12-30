@@ -25614,7 +25614,7 @@
       "day": "2026-12-30",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-30T18:00:37.230650Z",
-      "status": "accepted",
+      "status": "sent",
       "created_at": "2026-12-30T18:00:37.230650Z",
       "image_attempts": 1,
       "idea": "An abstract social-drama landscape of fragmented rooftops and a distant band of warm light, evoking displacement and human resilience.",
@@ -25708,8 +25708,10 @@
       "video_url": "https://raw.githubusercontent.com/Hero9994/tiktok-daily/c4fe66b9cb4a1357fd486a7cf5b82f8e92ec82bc/videos/2026-12-30-d9174705f3.mp4",
       "attempted_at": "2026-12-30T17:59:03.023196Z",
       "post_id": "6b3546ed897ea29066a2bfbd",
-      "buffer_status": "sending",
-      "last_checked_at": "2026-12-30T18:01:32.839584Z"
+      "buffer_status": "sent",
+      "last_checked_at": "2026-12-30T18:18:25.073489Z",
+      "sent_at": "2026-12-30T18:02:17.479Z",
+      "external_link": "https://tiktok.com/@tk.player7/video/7725158810372820257"
     }
   },
   "image_requests": {
