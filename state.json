@@ -25717,7 +25717,7 @@
       "day": "2026-12-31",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2026-12-31T15:44:31.406919Z",
-      "status": "content_ready",
+      "status": "image_ready",
       "created_at": "2026-12-31T15:44:31.406919Z",
       "image_attempts": 1,
       "idea": "A whimsical winter caper suggested through a moonlit peppermint-colored maze, tiny gift-shaped vaults, and playful heist-inspired geometry.",
@@ -25829,7 +25829,19 @@
         "automatic_review": true
       },
       "watch_reason": "قد يناسب محبي أفلام السرقات ذات الأجواء الاحتفالية.",
-      "post_kind": "cinema"
+      "post_kind": "cinema",
+      "hero_file": "2026-12-31-d5c92a448e-art.jpg",
+      "image_file": "2026-12-31-d5c92a448e-1.jpg",
+      "image_sha256": "7f343855b942abe88eb66798f3dc6060cdd8232f5e0e15577660f815d6895445",
+      "image_dhash": "a2a5903c393938f8",
+      "image_assets": [
+        {
+          "file": "2026-12-31-d5c92a448e-1.jpg",
+          "sha256": "7f343855b942abe88eb66798f3dc6060cdd8232f5e0e15577660f815d6895445"
+        }
+      ],
+      "football_template": null,
+      "cinema_template": "cinema-reference-reviewed-warning-v4"
     }
   },
   "image_requests": {
