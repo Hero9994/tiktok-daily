@@ -26066,7 +26066,12 @@
         }
       ],
       "football_template": "featured-centred-times-standings-v5",
-      "cinema_template": null
+      "cinema_template": null,
+      "image_url": "https://raw.githubusercontent.com/Hero9994/tiktok-daily/2ba31bc5aa053b88c93652ebf32e0f828793b744/images/2027-01-01-ee3ef5104d-1.jpg",
+      "image_urls": [
+        "https://raw.githubusercontent.com/Hero9994/tiktok-daily/2ba31bc5aa053b88c93652ebf32e0f828793b744/images/2027-01-01-ee3ef5104d-1.jpg",
+        "https://raw.githubusercontent.com/Hero9994/tiktok-daily/2ba31bc5aa053b88c93652ebf32e0f828793b744/images/2027-01-01-ee3ef5104d-2.jpg"
+      ]
     }
   },
   "image_requests": {
