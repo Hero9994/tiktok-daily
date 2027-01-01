@@ -26087,9 +26087,101 @@
       "day": "2027-01-01",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2027-01-01T15:00:00Z",
-      "status": "planned",
+      "status": "content_ready",
       "created_at": "2027-01-01T11:50:54.926259Z",
-      "image_attempts": 0
+      "image_attempts": 0,
+      "idea": "A quiet, contemplative composition of warm desert light and layered geometric forms, suggesting the emotional intimacy of a drama film.",
+      "prompt": "Create original abstract cinematic artwork inspired by the reflective mood of a drama film: layered shapes, soft golden desert light, muted sand and deep blue tones, subtle geometric patterns, elegant atmospheric depth. No people, objects tied to a specific film, logos, text, or recognizable copyrighted imagery. Keep all focal elements within the upper 65% and central 80% of the canvas, leaving the lower area visually quiet for an Arabic information panel.",
+      "title": "وجدة",
+      "caption": "تنبيه: قد يتضمن العمل مشاهد غير مناسبة\n\nتصميم أُعد بمساعدة الذكاء الاصطناعي.\n\nفيلم درامي سعودي صدر عام 2012.\n\n#أفلام #سينما #ترشيحات #ماذا_تشاهد #مسلسلات\n\nشاهدها على سيرفراتنا بجودة عالية وبدون تقطيع ⚡🏆",
+      "hashtags": [
+        "#أفلام",
+        "#سينما",
+        "#ترشيحات",
+        "#ماذا_تشاهد",
+        "#مسلسلات"
+      ],
+      "description": "فيلم درامي سعودي صدر عام 2012.",
+      "subject_id": "wikipedia-en:38828908",
+      "subject_title": "Wadjda",
+      "summary": "فيلم درامي سعودي صدر عام 2012.",
+      "source_url": "https://en.wikipedia.org/wiki/Wadjda",
+      "cinema_details": {
+        "poster_url": "https://upload.wikimedia.org/wikipedia/en/f/f4/Wadjda_%28film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "facts": [
+          {
+            "label": "نوع العمل",
+            "value": "فيلم"
+          },
+          {
+            "label": "سنة الإصدار",
+            "value": "2012"
+          },
+          {
+            "label": "المدة",
+            "value": "98 دقيقة"
+          },
+          {
+            "label": "بلد الإنتاج",
+            "value": "السعودية"
+          },
+          {
+            "label": "اللغة الأصلية",
+            "value": "العربية"
+          },
+          {
+            "label": "تقييم Common Sense",
+            "value": "5 / 5"
+          }
+        ],
+        "genres": [
+          "فلم دراما"
+        ],
+        "cast": [
+          {
+            "name": "ريم عبد الله",
+            "image_url": null,
+            "source_url": "https://www.wikidata.org/wiki/Q16231904"
+          },
+          {
+            "name": "وعد محمد",
+            "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Waad%20Mohammed%2C%20Boutiqaat%20-%20Aug%2030%2C%202020.jpg?width=300",
+            "source_url": "https://www.wikidata.org/wiki/Q16127311"
+          },
+          {
+            "name": "مريم الغامدي",
+            "image_url": null,
+            "source_url": "https://www.wikidata.org/wiki/Q12242410"
+          }
+        ],
+        "source_url": "https://www.wikidata.org/wiki/Q5474120",
+        "tvmaze_url": null
+      },
+      "subject_wikidata": "Q5474120",
+      "subject_imdb": "tt2258858",
+      "subject_elcinema": null,
+      "cinema_review": {
+        "wikipedia_title": "Wadjda",
+        "wiki_language": "en",
+        "review_url": "https://www.commonsensemedia.org/movie-reviews/wadjda",
+        "critic_rating": 5.0,
+        "rating_scale": 5,
+        "sex_nudity": "occasional_mature",
+        "sexual_focus": false,
+        "reviewed_at": "2026-10-28",
+        "wikipedia_pageid": 38828908,
+        "wikidata_id": "Q5474120",
+        "imdb_id": "tt2258858",
+        "kind": "film",
+        "language": "ar",
+        "rating_source": "Common Sense Media",
+        "review_note": "Review reports potentially unsuitable references, intimacy, nudity or adult themes; these do not define the work. Red viewer warning is required.",
+        "release_year": 2012,
+        "warning_required": true,
+        "production_country": "SA"
+      },
+      "watch_reason": "قد يناسب محبي الدراما والأفلام السعودية.",
+      "post_kind": "cinema"
     }
   },
   "image_requests": {
