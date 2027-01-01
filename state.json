@@ -26089,7 +26089,7 @@
       "due_at": "2027-01-01T15:00:00Z",
       "status": "content_ready",
       "created_at": "2027-01-01T11:50:54.926259Z",
-      "image_attempts": 0,
+      "image_attempts": 1,
       "idea": "A quiet, contemplative composition of warm desert light and layered geometric forms, suggesting the emotional intimacy of a drama film.",
       "prompt": "Create original abstract cinematic artwork inspired by the reflective mood of a drama film: layered shapes, soft golden desert light, muted sand and deep blue tones, subtle geometric patterns, elegant atmospheric depth. No people, objects tied to a specific film, logos, text, or recognizable copyrighted imagery. Keep all focal elements within the upper 65% and central 80% of the canvas, leaving the lower area visually quiet for an Arabic information panel.",
       "title": "وجدة",
