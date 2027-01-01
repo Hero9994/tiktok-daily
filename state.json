@@ -26087,7 +26087,7 @@
       "day": "2027-01-01",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2027-01-01T15:00:00Z",
-      "status": "content_ready",
+      "status": "image_ready",
       "created_at": "2027-01-01T11:50:54.926259Z",
       "image_attempts": 1,
       "idea": "A quiet, contemplative composition of warm desert light and layered geometric forms, suggesting the emotional intimacy of a drama film.",
@@ -26181,7 +26181,19 @@
         "production_country": "SA"
       },
       "watch_reason": "قد يناسب محبي الدراما والأفلام السعودية.",
-      "post_kind": "cinema"
+      "post_kind": "cinema",
+      "hero_file": "2027-01-01-b5554408c6-art.jpg",
+      "image_file": "2027-01-01-b5554408c6-1.jpg",
+      "image_sha256": "d823d30877462ea1b067bd200f6517ad1f8a2649e0b9518217d04b0e65a762b8",
+      "image_dhash": "b0ba84733d3975dc",
+      "image_assets": [
+        {
+          "file": "2027-01-01-b5554408c6-1.jpg",
+          "sha256": "d823d30877462ea1b067bd200f6517ad1f8a2649e0b9518217d04b0e65a762b8"
+        }
+      ],
+      "football_template": null,
+      "cinema_template": "cinema-reference-reviewed-warning-v4"
     }
   },
   "image_requests": {
