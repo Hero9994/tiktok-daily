@@ -25863,7 +25863,7 @@
       "day": "2027-01-01",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2027-01-01T13:00:00Z",
-      "status": "image_ready",
+      "status": "submitting",
       "created_at": "2027-01-01T11:50:02.472753Z",
       "image_attempts": 1,
       "idea": "Official tomorrow football fixtures 2027-01-02",
@@ -26077,7 +26077,8 @@
       "video_fingerprint": "82960a5a8d42ef5c47adcc2255102532d97450a37192cd6372e92eb221070e22",
       "music_file": "assets/audio/sports.m4a",
       "music_sha256": "2561bbcf312c40c690af495afe919a57cbd812ea2afd71ad9dcccbeba5543bfb",
-      "video_url": "https://raw.githubusercontent.com/Hero9994/tiktok-daily/fef8709239e8f21e2caeb23c756e8b765c4018a5/videos/2027-01-01-ee3ef5104d.mp4"
+      "video_url": "https://raw.githubusercontent.com/Hero9994/tiktok-daily/fef8709239e8f21e2caeb23c756e8b765c4018a5/videos/2027-01-01-ee3ef5104d.mp4",
+      "attempted_at": "2027-01-01T11:48:49.911753Z"
     }
   },
   "image_requests": {
