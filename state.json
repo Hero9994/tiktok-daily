@@ -26409,7 +26409,7 @@
       "day": "2027-01-02",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2027-01-02T15:51:06.671304Z",
-      "status": "accepted",
+      "status": "sent",
       "created_at": "2027-01-02T15:51:06.671304Z",
       "image_attempts": 1,
       "idea": "A quiet winter shoreline where cold sea light meets the warmth of a distant window, suggesting grief, family ties, and the weight of responsibility.",
@@ -26532,8 +26532,10 @@
       "video_url": "https://raw.githubusercontent.com/Hero9994/tiktok-daily/240992890a4deba75278ca95a1d404bb1cefdc59/videos/2027-01-02-675dd77ce9.mp4",
       "attempted_at": "2027-01-02T15:49:29.355657Z",
       "post_id": "6b391d03392b2fb2d35be0da",
-      "buffer_status": "sending",
-      "last_checked_at": "2027-01-02T15:51:41.292626Z"
+      "buffer_status": "sent",
+      "last_checked_at": "2027-01-02T17:16:18.837266Z",
+      "sent_at": "2027-01-02T15:53:13.657Z",
+      "external_link": "https://tiktok.com/@tk.player7/video/7726238566992416033"
     }
   },
   "image_requests": {
