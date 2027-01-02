@@ -26217,7 +26217,7 @@
       "day": "2027-01-02",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2027-01-02T15:50:10.351296Z",
-      "status": "content_ready",
+      "status": "image_ready",
       "created_at": "2027-01-02T15:50:10.351296Z",
       "image_attempts": 1,
       "idea": "Official tomorrow football fixtures 2027-01-03",
@@ -26363,14 +26363,30 @@
           }
         ],
         "date_mode": "tomorrow",
-        "checked_at": "2027-01-02T15:50:24.793538+00:00",
+        "checked_at": "2027-01-02T15:50:29.654662+00:00",
         "source_url": "https://www.football-data.org/",
         "sources": [
           "football-data.org",
           "UEFA.com"
         ]
       },
-      "source_url": "https://www.football-data.org/"
+      "source_url": "https://www.football-data.org/",
+      "hero_file": "2027-01-02-e1daf9a092-art.jpg",
+      "image_file": "2027-01-02-e1daf9a092-1.jpg",
+      "image_sha256": "ba7514952471c53adef47d624b9a4391ba5762bcb7ec60b3fd4410f6e1ebfd89",
+      "image_dhash": "9d1533371537178d",
+      "image_assets": [
+        {
+          "file": "2027-01-02-e1daf9a092-1.jpg",
+          "sha256": "ba7514952471c53adef47d624b9a4391ba5762bcb7ec60b3fd4410f6e1ebfd89"
+        },
+        {
+          "file": "2027-01-02-e1daf9a092-2.jpg",
+          "sha256": "6618859104a1691ab31f06a17ebe24af483f4a93c928f3e81b22eada92070ed0"
+        }
+      ],
+      "football_template": "featured-centred-times-standings-v5",
+      "cinema_template": null
     }
   },
   "image_requests": {
