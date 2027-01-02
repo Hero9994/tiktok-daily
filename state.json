@@ -26407,7 +26407,7 @@
       "day": "2027-01-02",
       "channel": "6ace9df3778b240e2ffd7494",
       "due_at": "2027-01-02T15:51:06.671304Z",
-      "status": "content_ready",
+      "status": "image_ready",
       "created_at": "2027-01-02T15:51:06.671304Z",
       "image_attempts": 1,
       "idea": "A quiet winter shoreline where cold sea light meets the warmth of a distant window, suggesting grief, family ties, and the weight of responsibility.",
@@ -26505,7 +26505,19 @@
         "warning_required": true
       },
       "watch_reason": "قد يناسب محبي الدراما النفسية والقصص العائلية الهادئة.",
-      "post_kind": "cinema"
+      "post_kind": "cinema",
+      "hero_file": "2027-01-02-675dd77ce9-art.jpg",
+      "image_file": "2027-01-02-675dd77ce9-1.jpg",
+      "image_sha256": "1891596d7cd5e4879d18e402c210f9c4bcee2ad2105b844bea030f2aa91a950c",
+      "image_dhash": "a4258932323b7ff8",
+      "image_assets": [
+        {
+          "file": "2027-01-02-675dd77ce9-1.jpg",
+          "sha256": "1891596d7cd5e4879d18e402c210f9c4bcee2ad2105b844bea030f2aa91a950c"
+        }
+      ],
+      "football_template": null,
+      "cinema_template": "cinema-reference-reviewed-warning-v4"
     }
   },
   "image_requests": {
